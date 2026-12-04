@@ -369,4 +369,14 @@ theorem q49_numbers :
 /-- The doubling used throughout is injective, so a doubled identity is the paper's identity. -/
 theorem double_injective (x y : Int) (h : 2 * x = 2 * y) : x = y := by omega
 
+/-- |PGammaL(3,9)| = 2 * 9^3 * (9^2-1) * (9^3-1) = 84913920. -/
+theorem pgammaL39_order : 2 * (9 ^ 3 * (9 ^ 2 - 1) * (9 ^ 3 - 1)) = 84913920 := by
+  decide
+
+/-- Incidence counts used in Proposition 6.3: 91*81 = 7371 homologies, and the two centraliser
+orders 11520 and 11232 give 7371 and 7560 as quotients of |PGammaL(3,9)|. -/
+theorem q9_incidence_numbers :
+    91 * 81 = 7371 ∧ 84913920 / 11520 = 7371 ∧ 84913920 / 11232 = 7560 := by
+  decide
+
 end TwoInt

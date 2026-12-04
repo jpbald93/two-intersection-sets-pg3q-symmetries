@@ -21,3 +21,5 @@ import TIV4.Basic
 #print axioms TwoInt.q25_numbers
 #print axioms TwoInt.q49_numbers
 #print axioms TwoInt.double_injective
+#print axioms TwoInt.pgammaL39_order
+#print axioms TwoInt.q9_incidence_numbers

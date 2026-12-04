@@ -1,0 +1,23 @@
+'TwoInt.Kp2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.Km2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.n2_sub_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.standard_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.planar_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.char_p' depends on axioms: [propext, Quot.sound]
+'TwoInt.spread_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.spread_odd' depends on axioms: [propext, Quot.sound]
+'TwoInt.singer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.survivors_eq' does not depend on any axioms
+'TwoInt.size_quadratic' does not depend on any axioms
+'TwoInt.planar_quadratic' does not depend on any axioms
+'TwoInt.table1' does not depend on any axioms
+'TwoInt.congruences_q9' does not depend on any axioms
+'TwoInt.involution_sizes' does not depend on any axioms
+'TwoInt.baer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoInt.baer_consequence' depends on axioms: [propext, Quot.sound]
+'TwoInt.invariant_counts' does not depend on any axioms
+'TwoInt.q25_numbers' depends on axioms: [propext]
+'TwoInt.q49_numbers' depends on axioms: [propext]
+'TwoInt.double_injective' depends on axioms: [propext, Quot.sound]
+'TwoInt.pgammaL39_order' depends on axioms: [propext]
+'TwoInt.q9_incidence_numbers' does not depend on any axioms
