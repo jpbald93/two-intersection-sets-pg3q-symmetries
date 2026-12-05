@@ -1,0 +1,5 @@
+T#0: 11 D-cases
+  T#0 D#6 (4, 5) pstar=23: complete, 0 new, 50640 pre-blocked, 17s
+  T#0 D#7 (4, 7) pstar=25: complete, 0 new, 50640 pre-blocked, 17s
+  T#0 D#9 (5, 7) pstar=23: complete, 0 new, 50640 pre-blocked, 114s
+  T#0 D#10 (5, 8) pstar=23: complete, 0 new, 50640 pre-blocked, 218s

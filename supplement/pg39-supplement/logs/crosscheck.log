@@ -1,0 +1,15 @@
+[SAT cross-check] 41 (Singer): UNSAT (build 0s, total 0s, 20 orbits, 29011 vars, 399006 clauses)
+case 41 finished in 0s
+[SAT cross-check] 13 (cubic+1): UNSAT (build 1s, total 17s, 64 orbits, 97019 vars, 1296314 clauses)
+case 13 finished in 17s
+[SAT cross-check] 5 (Q+1+1) T=(0, 1): UNSAT (build 4s, total 23s, 172 orbits, 259035 vars, 3475938 clauses)
+[SAT cross-check] 5 (Q+1+1) T=(0, 1, 2, 3, 4): UNSAT (build 5s, total 30s, 172 orbits, 259035 vars, 3475938 clauses)
+[SAT cross-check] 5 (Q+1+1) T=(0, 1, 2, 4, 6): UNSAT (build 4s, total 33s, 172 orbits, 259035 vars, 3475938 clauses)
+case 5a finished in 87s
+[SAT cross-check] homology A=26#0 C in: UNSAT (build 15s, total 24s, 456 orbits, 681883 vars, 9192686 clauses)
+[SAT cross-check] homology A=26#0 C out: UNSAT (build 16s, total 171s, 456 orbits, 681883 vars, 9192686 clauses)
+[SAT cross-check] homology A=26#1 C in: UNSAT (build 11s, total 17s, 456 orbits, 681883 vars, 9192686 clauses)
+[SAT cross-check] homology A=26#1 C out: UNSAT (build 11s, total 195s, 456 orbits, 681883 vars, 9192686 clauses)
+[SAT cross-check] homology A=26#2 C in: UNSAT (build 16s, total 19s, 456 orbits, 681883 vars, 9192686 clauses)
+[SAT cross-check] homology A=26#2 C out: UNSAT (build 24s, total 498s, 456 orbits, 681883 vars, 9192686 clauses)
+case homology26 finished in 928s

@@ -1,0 +1,13 @@
+(1, 4, 10) 41 (Singer)              orbits   20 line-orbits   142: INFEASIBLE (0.0s)
+(1, 4, 10) 13 (cubic+1)             orbits   64 line-orbits   574: INFEASIBLE (0.0s)
+(1, 4, 10) 7 (cubic+1)              orbits  118 line-orbits  1066: OPTIMAL (1.6s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 5 (Q+1+1)                orbits  172 line-orbits  1494: INFEASIBLE (3.0s)
+(1, 4, 10) 5 (Q+Q, Singer type)     orbits  164 line-orbits  1558: INFEASIBLE (0.0s)
+(1, 4, 10) 5 (Q1+Q2)                orbits  164 line-orbits  1494: OPTIMAL (1.8s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 3 (2,1,1) elation        orbits  334 line-orbits  2602: OPTIMAL (27.0s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 3 (2,2)                  orbits  280 line-orbits  2548: OPTIMAL (11.9s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 3 (3,1)                  orbits  280 line-orbits  2494: OPTIMAL (72.7s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 2 homology (1,3)         orbits  456 line-orbits  3822: UNKNOWN (300.0s)
+(1, 4, 10) 2 (2,2)                  orbits  420 line-orbits  3782: OPTIMAL (12.8s) |S|=280 line values [1, 4, 10]
+(1, 4, 10) 2 fpf (F_81 type)        orbits  410 line-orbits  3772: UNKNOWN (300.0s)
+(1, 4, 10) 2 Baer (Frobenius)       orbits  430 line-orbits  3796: OPTIMAL (24.9s) |S|=280 line values [1, 4, 10]

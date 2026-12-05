@@ -1,0 +1,5 @@
+| # | location | severity (BLOCKER/MAJOR/MINOR/NIT) | what is wrong | why | fix |
+|---|---|---|---|---|---|
+| — | Sections 3–4 | — | Nothing found. All algebraic identities, sizes, planar sizes, Cameron–Liebler parameters, Remark 3.3 (Singer subgroup of order $q+s+1$ partitioning $\mathrm{PG}(2,q)$ into $q-s+1$ Baer subplanes and $\binom{21}{8}=203490$), Theorem A(1)–(3) (including the divisibility identities for $2K_-$), Remark 3.4 ($p\mid 2e$ first at $q=3^6$), Theorem B(1)–(4) (all congruences mod $r$, the $\Lambda-q[P_0\in K]=m(q+1)$ derivation, the count $m+s[P_0\in K]$, and the Baer involution counting for $N_{\mathrm{odd}}$ and $N_{\mathrm{odd}}(\pi)$), and the concluding remark (elliptic quadric and single point at $s=5$) are verified and exact. | — | — |
+
+VERDICT: Sound and accurate; no issues found in Sections 3–4.

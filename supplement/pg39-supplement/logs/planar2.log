@@ -1,0 +1,18 @@
+  K=26 T#0: class found |Aut|=26, 1344 normal images (0s)
+  K=26 T#0: class found |Aut|=16, 1512 normal images (0s)
+  K=26 T#0: class found |Aut|=80, 84 normal images (1s)
+ K=26 T#0: done, 3 classes through this T-type, 2940 blocked, 80s
+  K=26 T#1: class found |Aut|=16, 1680 normal images (0s)
+  K=26 T#1: class found |Aut|=80, 882 normal images (0s)
+ K=26 T#1: done, 2 classes through this T-type, 2562 blocked, 98s
+K=26: 3 classes
+   |Aut|=26 elements (order,fixedpts):count {(1, 91): 1, (2, 13): 1, (13, 0): 12, (26, 0): 12}
+   |Aut|=16 elements (order,fixedpts):count {(1, 91): 1, (2, 11): 5, (2, 13): 4, (4, 3): 2, (8, 1): 4}
+   |Aut|=80 elements (order,fixedpts):count {(1, 91): 1, (2, 11): 11, (4, 3): 10, (4, 5): 40, (4, 11): 2, (5, 1): 4, (10, 1): 4, (20, 1): 8}
+  K=35 T#0: class found |Aut|=2, 34560 normal images (2s)
+  K=35 T#0: class found |Aut|=16, 4800 normal images (3s)
+  K=35 T#0: class found |Aut|=16, 5760 normal images (4s)
+  K=35 T#0: class found |Aut|=40, 960 normal images (11s)
+  K=35 T#0: class found |Aut|=32, 2160 normal images (20s)
+  K=35 T#0: class found |Aut|=32, 2160 normal images (26s)
+  K=35 T#0: class found |Aut|=64, 240 normal images (134s)

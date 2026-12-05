@@ -1,0 +1,13 @@
+| item | verdict | reason |
+|---|---|---|
+| L1 | IDENTICAL | Substituting \(q=s^2\) gives the right-hand sides of `Kp2_eq` and `Km2_eq`, with the same signs. BLIND packages the two identities as a conjunction. |
+| L2 | DIFFERENT | `standard_eq` verifies a counting identity for every \(s\) and either prescribed doubled size \(N\). BLIND fixes \(q=9\), **assumes** the counting equations, and eliminates variables from them. It does not verify the identity for the prescribed sizes. The hypothesis \(m<n\) is unnecessary, but the statement is not vacuous. |
+| L3 | IDENTICAL | Unfolding `hm_2` and `hn_2` gives exactly the two factors in `planar_sizes`; the polynomial on the left is unchanged. |
+| L4 | STRONGER | For natural inputs, substituting \(s=pu\) recovers `char_p`: since \(p\ge3\), divisibility of \(x-1\) is equivalent to residue \(1\). BLIND also covers negative \(u\) and \(s\); for example \(p=3,u=-1,s=-3,m=8\) satisfies its hypotheses. |
+| L5 | IDENTICAL | This matches `spread_contradiction`, including the bound \(s\ge2\) and all four comparisons. It does not restate the separate exact-difference lemmas `spread_m_identities` and `spread_n_identities`. |
+| L6 | STRONGER | Setting \(s=a+1\) recovers `singer`: for prime \(r\), not dividing the product is equivalent to not dividing any factor. BLIND quantifies over all integer \(s\), not just positive \(s\). This is a domain extension, not a new prime-factor obstruction: the factors can be tested modulo \(r\) using a positive representative. |
+| L7 | DIFFERENT | The 16 entries agree, but `survivors_eq` is ordered list equality, whereas BLIND characterizes membership by existence of bounded integer witnesses. Membership does not specify order or multiplicity, and the supplied signature does not show that `survivors` tests `Feasible9`. |
+| L8 | DIFFERENT | The identity matches `baer_identity`. The consequences change in two directions: BLIND uses upper bounds rather than exact equalities, but requires nonnegative witnesses satisfying all three counting equations. `baer_consequence` needs only natural \(b,n_3\) and the respective scalar equality. |
+| L9 | UNREADABLE | `invariant_counts` is cut off at `= 9`, so its totals cannot be fully compared. On the visible prefix BLIND is weaker: it gives the quotients but omits both zero-remainder assertions. **False prose claim:** \(832\nmid11232\) (the remainder is \(416\)). The displayed divisions used in the Baer sum are nevertheless exact. |
+
+OVERALL: L1, L3 and L5 match their direct counterparts. L4 and L6 extend the quantified domains; L2, L7 and L8 change the claims. L9 is only partially comparable. No displayed BLIND theorem is false or vacuous; the false assertion is in L9’s explanatory prose.

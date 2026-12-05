@@ -1,0 +1,11 @@
+TIV4 receipt
+============
+pin           6ee71c98c0d77cfc30fd74b5911736664f47024a
+toolchain     leanprover/lean4:v4.33.1
+mathlib       0df444a360eaa60ab8c11dca51a86af692955474
+build         lake build -> 8708 jobs, exit 0
+axioms        23 declarations: 8 [propext, Classical.choice, Quot.sound]; 4 [propext, Quot.sound];
+              3 [propext]; 8 none
+forbidden     no sorry, admit or native_decide
+sha256        b43a32c965f3078c0374175d802bf6b1390080a89ee9670c2912d6d976fca6cf  TIV4/Basic.lean
+sha256        2ad8ffa6ea3db34780d45af5e29cbf84254d96d673bfbfe03206cef0980fb5a5  TIV4/Axioms.lean

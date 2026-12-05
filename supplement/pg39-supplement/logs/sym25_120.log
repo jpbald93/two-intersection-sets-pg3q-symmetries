@@ -1,0 +1,5 @@
+(2, 5)     41 (Singer)              orbits   20 line-orbits   142: INFEASIBLE (0.2s)
+(2, 5)     13 (cubic+1)             orbits   64 line-orbits   574: INFEASIBLE (12.0s)
+(2, 5)     7 (cubic+1)              orbits  118 line-orbits  1066: UNKNOWN (120.0s)
+(2, 5)     5 (Q+1+1)                orbits  172 line-orbits  1494: UNKNOWN (120.0s)
+(2, 5)     5 (Q+Q, Singer type)     orbits  164 line-orbits  1558: INFEASIBLE (0.0s)

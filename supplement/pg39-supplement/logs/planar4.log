@@ -1,0 +1,15 @@
+   NEW class #1 |Aut|=2 (seed T#0); normal images per T-type [34560, 48000]
+   NEW class #2 |Aut|=16 (seed T#0); normal images per T-type [4800, 4800]
+   NEW class #3 |Aut|=16 (seed T#0); normal images per T-type [5760, 2400]
+   NEW class #4 |Aut|=40 (seed T#0); normal images per T-type [960, 4320]
+   NEW class #5 |Aut|=32 (seed T#0); normal images per T-type [2160, 3000]
+   NEW class #6 |Aut|=32 (seed T#0); normal images per T-type [2160, 3000]
+   NEW class #7 |Aut|=64 (seed T#1); normal images per T-type [240, 3600]
+seeding done: 7 classes (148s)
+T#0: 11 direction-pair cases
+  T#0 D#0 (0, 1): complete, 0 new classes, 50640 pre-blocked, 39s (elapsed 187s)
+  T#0 D#1 (0, 2): complete, 0 new classes, 50640 pre-blocked, 40s (elapsed 227s)
+  T#0 D#2 (0, 4): complete, 0 new classes, 50640 pre-blocked, 36s (elapsed 263s)
+  T#0 D#3 (0, 5): complete, 0 new classes, 50640 pre-blocked, 301s (elapsed 565s)
+  T#0 D#4 (0, 7): complete, 0 new classes, 50640 pre-blocked, 210s (elapsed 776s)
+  T#0 D#5 (0, 8): complete, 0 new classes, 50640 pre-blocked, 372s (elapsed 1148s)

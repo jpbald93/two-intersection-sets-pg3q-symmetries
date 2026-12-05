@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Qogd5YxaHQIE10WxASb+1y8owfk</id>
+  <title>arXiv Query: search_query=abs:"sets of type" AND abs:"PG(3"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-04T20:34:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22sets+of+type%22+AND+abs:%22PG(3%22&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1905.08470v1</id>
+    <title>Generalized constructions of Menon-Hadamard difference sets</title>
+    <updated>2019-05-21T07:36:49Z</updated>
+    <link href="https://arxiv.org/abs/1905.08470v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.08470v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit the problem of constructing Menon-Hadamard difference sets. In 1997, Wilson and Xiang gave a general framework for constructing Menon-Hadamard difference sets by using a combination of a spread and four projective sets of type Q in ${\mathrm{PG}}(3,q)$. They also found examples of suitable spreads and projective sets of type Q for $q=5,13,17$. Subsequently, Chen (1997) succeeded in finding a spread and four projective sets of type Q in ${\mathrm{PG}}(3,q)$ satisfying the conditions in the Wilson-Xiang construction for all odd prime powers $q$. Thus, he showed that there exists a Menon-Hadamard difference set of order $4q^4$ for all odd prime powers $q$. However, the projective sets of type Q found by Chen have automorphisms different from those of the examples constructed by Wilson and Xiang. In this paper, we first generalize Chen's construction of projective sets of type Q by using `semi-primitive' cyclotomic classes. This demonstrates that the construction of projective sets of type Q satisfying the conditions in the Wilson-Xiang construction is much more flexible than originally thought. Secondly, we give a new construction of spreads and projective sets of type Q in ${\mathrm{PG}}(3,q)$ for all odd prime powers $q$, which generalizes the examples found by Wilson and Xiang. This solves a problem left open in Section 5 of the Wilson-Xiang paper from 1997.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-21T07:36:49Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Qing Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.5634v1</id>
+    <title>A new family of tight sets in $\mathcal{Q}^{+}(5,q)$</title>
+    <updated>2014-09-19T12:53:43Z</updated>
+    <link href="https://arxiv.org/abs/1409.5634v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.5634v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we describe a new infinite family of $\frac{q^{2}-1}{2}$-tight sets in the hyperbolic quadrics $\mathcal{Q}^{+}(5,q)$, for $q \equiv 5 \mbox{ or } 9 \bmod{12}$. Under the Klein correspondence, these correspond to Cameron--Liebler line classes of ${\rm PG}(3,q)$ having parameter $\frac{q^{2}-1}{2}$. This is the second known infinite family of nontrivial Cameron--Liebler line classes, the first family having been described by Bruen and Drudge with parameter $\frac{q^{2}+1}{2}$ in ${\rm PG}(3,q)$ for all odd $q$.
+  The study of Cameron--Liebler line classes is closely related to the study of symmetric tactical decompositions of ${\rm PG}(3,q)$ (those having the same number of point classes as line classes). We show that our new examples occur as line classes in such a tactical decomposition when $q \equiv 9 \bmod 12$ (so $q = 3^{2e}$ for some positive integer $e$), providing an infinite family of counterexamples to a conjecture made by Cameron and Liebler in 1982; the nature of these decompositions allows us to also prove the existence of a set of type $\left(\frac{1}{2}(3^{2e}-3^{e}), \frac{1}{2}(3^{2e}+3^{e}) \right)$ in the affine plane ${\rm AG}(2,3^{2e})$ for all positive integers $e$. This proves a conjecture made by Rodgers in his PhD thesis.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-19T12:53:43Z</published>
+    <arxiv:comment>27 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 78, 655-678 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jeroen Demeyer</name>
+    </author>
+    <author>
+      <name>Klaus Metsch</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-014-0023-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-014-0023-9" title="doi"/>
+  </entry>
+</feed>

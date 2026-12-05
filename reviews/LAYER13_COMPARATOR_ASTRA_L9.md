@@ -1,0 +1,1 @@
+| L9 | WEAKER | The zero remainders make both quotients exact, and the homology sum, Baer sum, and two totals match. But Lean uses 84913920 as a numeral without asserting that it equals the order of PGammaL(3,9). |

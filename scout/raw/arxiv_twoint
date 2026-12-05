@@ -1,0 +1,1095 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fgHh1PqM6RyrIra/tDLIt2rxhDg</id>
+  <title>arXiv Query: search_query=all:"two-intersection"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-04T20:34:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22two-intersection%22&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>217</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1611.01305v1</id>
+    <title>Conference matrices with maximum excess and two-intersection sets</title>
+    <updated>2016-11-04T10:16:28Z</updated>
+    <link href="https://arxiv.org/abs/1611.01305v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.01305v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A two-intersection set with parameters $(j;α,β)$ for a block design is a $j$-subset of the point set of the design, which intersects every block in $α$ or $β$ points. In this paper, we show the existence of a two-intersection set with parameters $(2m^2-m+1;m^2-m,m^2)$ for the block design obtained from translations of the set of nonzero squares in the finite field of order $q=4m^2+1$. As an application, we give a construction of conference matrices with maximum excess based on the two-intersection sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-04T10:16:28Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Sho Suda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0701029v1</id>
+    <title>The Inhabitation Problem for Rank Two Intersection Types</title>
+    <updated>2007-01-05T08:38:14Z</updated>
+    <link href="https://arxiv.org/abs/cs/0701029v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0701029v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove that the inhabitation problem for rank two intersection types is decidable, but (contrary to common belief) EXPTIME-hard. The exponential time hardness is shown by reduction from the in-place acceptance problem for alternating Turing machines.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-01-05T08:38:14Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LO"/>
+    <author>
+      <name>Dariusz Kusmierek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.06792v3</id>
+    <title>On sets of subspaces with two intersection dimensions and a geometrical junta bound</title>
+    <updated>2021-08-06T10:42:49Z</updated>
+    <link href="https://arxiv.org/abs/2009.06792v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.06792v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, constant dimension subspace codes whose codewords have subspace distance in a prescribed set of integers, are considered. The easiest example of such an object is a {\it junta}; i.e. a subspace code in which all codewords go through a common subspace. We focus on the case when only two intersection values for the codewords, are assigned. In such a case we determine an upper bound for the dimension of the vector space spanned by the elements of a non-junta code. In addition, if the two intersection values are consecutive, we prove that such a bound is tight, and classify the examples attaining the largest possible dimension as one of four infinite families.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-14T23:52:40Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giovanni Longobardi</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <author>
+      <name>Rocco Trombetti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.02279v1</id>
+    <title>On the 430-cap of $\mathrm{PG}(6,4)$ having two intersection sizes with respect to hyperplanes</title>
+    <updated>2023-04-05T07:59:43Z</updated>
+    <link href="https://arxiv.org/abs/2304.02279v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.02279v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $\mathcal{C}$ be a 430-cap of $\mathrm{PG}(6,4)$ having two intersection sizes with respect to hyperplanes. We show that no hyperplane of $\mathrm{PG}(6,4)$ intersects $\mathcal{C}$ in a Hill 78-cap. So if it can be shown that the Hill 78-cap of $\mathrm{PG}(5,4)$ is projectively unique, then such a 430-cap does not exist, or equivalently, a two-weight $[430,7]_{\mathbb{F}_4}$ linear code with dual weight at least 4, does not exist.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-05T07:59:43Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.14224v4</id>
+    <title>Capillary condensation of saturated vapor in a corner formed by two intersecting walls</title>
+    <updated>2022-05-22T10:38:33Z</updated>
+    <link href="https://arxiv.org/abs/2106.14224v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.14224v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The dynamics of saturated vapor between two intersecting walls is examined. It is shown that, if the angle $φ$ between the walls is sufficiently small, the vapor becomes unstable, and spontaneous condensation occurs in the corner, similar to the so-called capillary condensation of vapor into a porous medium. As a result, an ever-growing liquid meniscus develops near the corner. The diffuse-interface model and the lubrication approximation are used to demonstrate that the meniscus grows if and only if $φ+2θ&lt;π$, where $θ$ is the contact angle corresponding to the fluid/solid combination under consideration. This criterion has a simple physical explanation: if it holds, the meniscus surface is concave -- hence, the Kelvin effect causes condensation. Once the thickness of the condensate exceeds by an order of magnitude the characteristic interfacial thickness, the volume of the meniscus starts to grow linearly with time. If the near-vertex region of the corner is smoothed, the instability can be triggered off only by finite-size perturbations, such that include enough liquid to cover the smoothed aria by a microscopically-thin liquid film.</summary>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-27T12:52:12Z</published>
+    <arxiv:primary_category term="cond-mat.soft"/>
+    <author>
+      <name>E. S. Benilov</name>
+    </author>
+    <arxiv:doi>10.1063/5.0095845</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1063/5.0095845" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.11781v1</id>
+    <title>Two intersecting radio shells: relics of galaxy merger shocks ?</title>
+    <updated>2025-07-15T22:39:39Z</updated>
+    <link href="https://arxiv.org/abs/2507.11781v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.11781v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present the discovery of two intersecting radio shells, likely radio relics, surrounding a compact galaxy group dominated by a massive elliptical galaxy. The shells present as partial, edge-brightened rings with diameters of about 240" (720 kpc) each and resemble a pair of odd radio circles. The central galaxy, WISEA J184105.19-654753.8, which shows signs of interactions, is radio bright, has a stellar mass of 3.1 x 10^11 Msun (for a redshift of zphot = 0.18) and is located in the intersect region. The double radio shell system, which we refer to as ORC J1841-6547 (also known as ORC 6), was detected in 944 MHz radio continuum images obtained with Phased Array Feeds on the Australian Square Kilometre Array Pathfinder (ASKAP). The more prominent, north-western shell may be associated with an X-ray detection, while the weaker, south-eastern shell has no counterpart at non-radio wavelength. We propose outwards moving shocks from galaxy mergers driving into the intragroup medium, re-energising relic radio lobes, as a possible formation scenario for the observed radio shells. We conclude that at least some ORCs are shock-energised relics in the outskirts of galaxy groups, which originate during the merger evolution of the brightest group galaxy.</summary>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-15T22:39:39Z</published>
+    <arxiv:comment>12 pages, 10 figures, submitted to PASA, comments welcome</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.GA"/>
+    <author>
+      <name>Bärbel S. Koribalski</name>
+      <arxiv:affiliation>ATNF CSIRO, Australia</arxiv:affiliation>
+      <arxiv:affiliation>Western Sydney University, Australia</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Klaus Dolag</name>
+      <arxiv:affiliation>Universitäts-Sternwarte, Fakultät für Physik, Ludwig-Maximilians-Universität München, Germany</arxiv:affiliation>
+      <arxiv:affiliation>Max-Planck-Institut für Astrophysik, Germany</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ildar Khabibullin</name>
+      <arxiv:affiliation>Universitäts-Sternwarte, Fakultät für Physik, Ludwig-Maximilians-Universität München, Germany</arxiv:affiliation>
+      <arxiv:affiliation>Max-Planck-Institut für Astrophysik, Germany</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ludwig M. Böss</name>
+      <arxiv:affiliation>Department of Astronomy and Astrophysics, The University of Chicago, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anna Ivleva</name>
+      <arxiv:affiliation>Universitäts-Sternwarte, Fakultät für Physik, Ludwig-Maximilians-Universität München, Germany</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ray P. Norris</name>
+      <arxiv:affiliation>ATNF CSIRO, Australia</arxiv:affiliation>
+      <arxiv:affiliation>Western Sydney University, Australia</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.08853v1</id>
+    <title>Exclusion Process on two intersected lanes with constrained resources: Symmetry breaking and shock dynamics</title>
+    <updated>2021-03-16T05:08:41Z</updated>
+    <link href="https://arxiv.org/abs/2103.08853v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.08853v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a study of exclusion process on a peculiar topology of network with two intersected lanes, competing for the particles in a reservoir with finite capacity. To provide a theoretical ground for our findings, we exploit mean-field approximation along with domain-wall theory. The stationary properties of the system including phase transitions, density profiles and position of the domain-wall are derived analytically. Under the similar dynamical rules, the particles of both the lanes interact only at the intersected site. The symmetry of system is maintained till number of particles do not exceed total number of sites. However, beyond this the symmetry breaking phenomenon occurs resulting in the appearance of asymmetric phases and continues to persist even for infnite number of particles. The complexity of phase diagram shows a non-monotonic behaviour with increasing number of particles in the system. A bulk induced shock appears in a symmetric phase, whereas, a boundary induced shock is observed in symmetric as well as asymmetric phase. Monitoring the location of shock with increasing entry of particles, we explain the possible phase transitions. The theoretical results are supported by extensive Monte Carlo simulations and explained using simple physical arguments.</summary>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-16T05:08:41Z</published>
+    <arxiv:primary_category term="cond-mat.stat-mech"/>
+    <arxiv:journal_ref>Phys. Rev. E 104, 014138 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Akriti Jindal</name>
+    </author>
+    <author>
+      <name>Arvind Kumar Gupta</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevE.104.014138</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevE.104.014138" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.6748v1</id>
+    <title>An enumeration of certain projective ternary two-weight codes and their relationship to the cubic Segre variety</title>
+    <updated>2014-06-26T02:06:22Z</updated>
+    <link href="https://arxiv.org/abs/1406.6748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.6748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We detail the enumeration of all two-intersection sets of the five-dimensional projective space over the field of order 3 that are invariant under an element of order 7, which include the examples of Hill (1973) and Gulliver (1996). Up to projective equivalence, there are 6635 such two-intersection sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-26T02:06:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michael Martis</name>
+    </author>
+    <author>
+      <name>John Bamberg</name>
+    </author>
+    <author>
+      <name>Sylvia Morris</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1507.07799v1</id>
+    <title>Congestion management in traffic-light intersections via Infinitesimal Perturbation Analysis</title>
+    <updated>2015-07-28T15:09:56Z</updated>
+    <link href="https://arxiv.org/abs/1507.07799v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1507.07799v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a flow-control technique in traffic-light intersections, aiming at regulating queue lengths to given reference setpoints. The technique is based on multivariable integrators with adaptive gains, computed at each control cycle by assessing the IPA gradients of the plant functions. Moreover, the IPA gradients are computable on-line despite the absence of detailed models of the traffic flows. The technique is applied to a two-intersection system where it exhibits robustness with respect to modeling uncertainties and computing errors, thereby permitting us to simplify the on-line computations perhaps at the expense of accuracy while achieving the desired tracking. We compare, by simulation, the performance of a centralized, joint two-intersection control with distributed control of each intersection separately, and show similar performance of the two control schemes for a range of parameters.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-07-28T15:09:56Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Carla Seatzu</name>
+    </author>
+    <author>
+      <name>Yorai Wardi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.6526v2</id>
+    <title>Cameron-Liebler line classes with parameter $x=\frac{q^2-1}{2}$</title>
+    <updated>2015-02-10T04:01:10Z</updated>
+    <link href="https://arxiv.org/abs/1406.6526v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.6526v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we give an algebraic construction of a new infinite family of Cameron-Liebler line classes with parameter $x=\frac{q^2-1}{2}$ for $q\equiv 5$ or $9\pmod{12}$, which generalizes the examples found by Rodgers in \cite{rodgers} through a computer search. Furthermore, in the case where $q$ is an even power of $3$, we construct the first infinite family of affine two-intersection sets in $\mathrm{AG}(2,q)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-25T11:25:33Z</published>
+    <arxiv:comment>22 pages, reviced version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Tao Feng</name>
+    </author>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Qing Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.13069v2</id>
+    <title>On subspace designs</title>
+    <updated>2023-11-14T15:11:27Z</updated>
+    <link href="https://arxiv.org/abs/2204.13069v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.13069v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Guruswami and Xing introduced subspace designs in 2013 to give the first construction of positive rate rank metric codes list-decodable beyond half the distance. In this paper we provide bounds involving the parameters of a subspace design, showing they are tight via explicit constructions. We point out a connection with sum-rank metric codes, dealing with optimal codes and minimal codes with respect to this metric. Applications to two-intersection sets with respect to hyperplanes, two-weight codes, cutting blocking sets and lossless dimension expanders are also provided.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-27T17:07:57Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <arxiv:journal_ref>EMS Surveys in Mathematical Sciences, 2023</arxiv:journal_ref>
+    <author>
+      <name>Paolo Santonastaso</name>
+    </author>
+    <author>
+      <name>Ferdinando Zullo</name>
+    </author>
+    <arxiv:doi>10.4171/emss/77</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4171/emss/77" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.09123v1</id>
+    <title>A new infinite family of maximum $h$-scattered $\mathbb{F}_q$-subspaces of $V(m(h+1),q^n)$ and associated MRD codes</title>
+    <updated>2024-05-15T06:38:01Z</updated>
+    <link href="https://arxiv.org/abs/2405.09123v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.09123v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The exploration of linear subspaces, particularly scattered subspaces, has garnered considerable attention across diverse mathematical disciplines in recent years, notably within finite geometries and coding theory. Scattered subspaces play a pivotal role in analyzing various geometric structures such as blocking sets, two-intersection sets, complete arcs, caps in affine and projective spaces over finite fields and rank metric codes. This paper introduces a new infinite family of $h$-subspaces, along with their associated MRD codes. Additionally, it addresses the task of determining the generalized weights of these codes. Notably, we demonstrate that these MRD codes exhibit some larger generalized weights compared to those previously identified.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-15T06:38:01Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Daniele Bartoli</name>
+    </author>
+    <author>
+      <name>Alessandro Giannoni</name>
+    </author>
+    <author>
+      <name>Giuseppe Marino</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.16352v1</id>
+    <title>Cameron-Liebler line classes</title>
+    <updated>2020-06-29T20:17:26Z</updated>
+    <link href="https://arxiv.org/abs/2006.16352v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.16352v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>New examples of Cameron-Liebler line classes in $\mathrm{PG}(3,q)$ are given with parameter $\frac{1}{2}(q^2 -1)$. These examples have been constructed for many odd values of $q$ using a computer search, by forming a union of line orbits from a cyclic collineation group acting on the space. While there are many equivalent characterizations of these objects, perhaps the most significant is that a set of lines $\mathcal{L}$ in $\mathrm{PG}(3,q)$ is a Cameron-Liebler line class with parameter $x$ if and only if every spread $\mathcal{S}$ of the space shares precisely $x$ lines with $\mathcal{L}$. These objects are related to generalizations of symmetric tactical decompositions of $\mathrm{PG}(3,q)$, as well as to subgroups of $\mathrm{PΓL}(4,q)$ having equally many orbits on points and lines of $\mathrm{PG}(3,q)$. Furthermore, in some cases the line classes we construct are related to two-intersection sets in $\mathrm{AG}(2,q)$. Since there are very few known examples of these sets for $q$ odd, any new results in this direction are of particular interest.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-29T20:17:26Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 68 (2013), 33-37</arxiv:journal_ref>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-011-9581-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-011-9581-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.08004v2</id>
+    <title>The Generalized Turán Problem of Two Intersecting Cliques</title>
+    <updated>2021-06-08T12:47:41Z</updated>
+    <link href="https://arxiv.org/abs/2101.08004v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.08004v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For $s&lt;r$, let $B_{r,s}$ be the graph consisting of two copies of $K_r$, which share exactly $s$ vertices. Denote by $ex(n, K_r, B_{r,s})$ the maximum number of copies of $K_r$ in a $B_{r,s}$-free graph on $n$ vertices. In 1976, Erdős and Sós determined $ex(n,K_3,B_{3,1})$. Recently, Gowers and Janzer showed that $ex(n,K_r,B_{r,r-1})=n^{r-1-o(1)}$. It is a natural question to ask for $ex(n,K_r,B_{r,s})$ for general $r$ and $s$. In this paper, we mainly consider the problem for $s=1$. Utilizing the Zykov's symmetrization, we show that $ex(n,K_4, B_{4,1})=\lfloor (n-2)^2/4\rfloor$ for $n\geq 45$. For $r\geq 5$ and $n$ sufficiently large, by the Füredi's structure theorem we show that $ex(n,K_r,B_{r,1}) =\mathcal{N}(K_{r-2},T_{r-2}(n-2))$, where $\mathcal{N}(K_{r-2},T_{r-2}(n-2))$ represents the number of copies of $K_{r-2}$ in the $(r-2)$-partite Turán graph on $n-2$ vertices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-20T07:27:24Z</published>
+    <arxiv:comment>20 pages,5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Erica L. L. Liu</name>
+    </author>
+    <author>
+      <name>Jian Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0608049v2</id>
+    <title>Minimal length of two intersecting simple closed geodesics</title>
+    <updated>2006-08-14T08:47:49Z</updated>
+    <link href="https://arxiv.org/abs/math/0608049v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0608049v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  On a hyperbolic Riemann surface, given two simple closed geodesics that intersect $n$ times, we address the question of a sharp lower bound $L_n$ on the length attained by the longest of the two geodesics. We show the existence of a surface $S_n$ on which there exists two simple closed geodesics of length $L_n$ intersecting $n$ times and explicitly find $L_n$ for $n\leq 3$.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-08-02T12:40:32Z</published>
+    <arxiv:comment>Typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Thomas Gauglhofer</name>
+    </author>
+    <author>
+      <name>Hugo Parlier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.13194v2</id>
+    <title>Finding best approximation pairs for two intersections of closed convex sets</title>
+    <updated>2021-10-15T18:04:16Z</updated>
+    <link href="https://arxiv.org/abs/2102.13194v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.13194v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of finding a best approximation pair of two sets, which in turn generalizes the well known convex feasibility problem, has a long history that dates back to work by Cheney and Goldstein in 1959.
+  In 2018, Aharoni, Censor, and Jiang revisited this problem and proposed an algorithm that can be used when the two sets are finite intersections of halfspaces. Motivated by their work, we present alternative algorithms that utilize projection and proximity operators. Numerical experiments indicate that these methods are competitive and sometimes superior to the one proposed by Aharoni et al.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-25T22:16:23Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Heinz H. Bauschke</name>
+    </author>
+    <author>
+      <name>Shambhavi Singh</name>
+    </author>
+    <author>
+      <name>Xianfu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1310.5747v2</id>
+    <title>Full characterisation of attractors of two intersected asynchronous Boolean automata cycles</title>
+    <updated>2014-02-18T16:11:28Z</updated>
+    <link href="https://arxiv.org/abs/1310.5747v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.5747v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The understanding of Boolean automata networks dynamics takes an important place in various domains of computer science such as computability, complexity and discrete dynamical systems. In this paper, we make a step further in this understanding by focusing on their cycles, whose necessity in networks is known as the brick of their complexity. We present new results that provide a characterisation of the transient and asymptotic dynamics, i.e. of the computational abilities, of asynchronous Boolean automata networks composed of two cycles that intersect at one automaton, the so-called double-cycles. To do so, we introduce an efficient formalism inspired by algorithms to define long sequences of updates, that allows a better description of their dynamics than previous works in this area.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-21T22:27:53Z</published>
+    <arxiv:primary_category term="cs.FL"/>
+    <author>
+      <name>Tarek Melliti</name>
+    </author>
+    <author>
+      <name>Mathilde Noual</name>
+    </author>
+    <author>
+      <name>Damien Regnault</name>
+    </author>
+    <author>
+      <name>Sylvain Sené</name>
+    </author>
+    <author>
+      <name>Jérémy Sobieraj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.04743v3</id>
+    <title>Affine-null metric formulation of General Relativity at two intersecting null hypersurfaces</title>
+    <updated>2019-05-22T18:29:38Z</updated>
+    <link href="https://arxiv.org/abs/1810.04743v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.04743v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit Winicour's affine-null metric initial value formulation of General Relativity, where the characteristic initial value formulation is set up with a null metric having two affine parameters. In comparison to past work, where the application of the formulation was aimed for the timelike-null initial value problem, we consider here a boundary surface that is a null hypersurface. All of the initial data are either metric functions or first derivatives of the metric. Given such a set of initial data, Einstein equations can be integrated in a hierarchical manner, where first a set of equations is solved hierarchically on the null hypersurface serving as a boundary. Second, with the obtained boundary values, a set of differential equations, similar to the equations of the Bondi-Sachs formalism, comprising of hypersurface and evolution equations is solved hierarchically to find the entire space-time metric. An example is shown how the double null Israel black hole solution arises after specification to spherical symmetry and vacuum. This black hole solution is then discussed to with respect to Penrose conformal compactification of spacetime.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.HE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-10T20:41:09Z</published>
+    <arxiv:comment>28 pages, matches (up to reference listing) published version</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys. Rev. D 99, 104048 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Thomas Mädler</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.99.104048</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.99.104048" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.04316v1</id>
+    <title>Harmonic Green and Neumann functions for domains bounded by two intersecting circular arcs</title>
+    <updated>2019-04-08T19:31:14Z</updated>
+    <link href="https://arxiv.org/abs/1904.04316v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.04316v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The parqueting-reflection principle is shown to also work for constructing harmonic Green functions and harmonic Neumann functions for a class of domains, which are bounded by two arcs in $\mathbb{C}$ with a special intersecting angle $π/n, n\in\mathbb{N}^*$. Applying the Green representation formula and the Neumann representation formula we solve the Dirichlet and Neumann boundary problem to the Poisson equation in these domains.</summary>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-08T19:31:14Z</published>
+    <arxiv:comment>17 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CV"/>
+    <author>
+      <name>Hanxing Lin</name>
+    </author>
+    <arxiv:doi>10.1080/17476933.2020.1816984</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/17476933.2020.1816984" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0912.3873v1</id>
+    <title>Reduced Hamiltonian for intersecting shells and Hawking radiation</title>
+    <updated>2009-12-19T08:52:04Z</updated>
+    <link href="https://arxiv.org/abs/0912.3873v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0912.3873v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider the dynamics of one or more self gravitating shells of matter in a centrally symmetric gravitational field in the Painleve' family of gauges. We give the reduced hamiltonian for two intersecting shells, both massless and massive. Such a formulation is applied to the computation of the semiclassical action of two intersecting shells. The relation of the imaginary part of the space-part of the action to the computation of the Bogoliubov coefficients is revisited.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-12-19T08:52:04Z</published>
+    <arxiv:comment>10 pages, 5 figures. Talk at the 1st Mediterranean Conference on Classical and Quantum Gravity, Kolymbari, Greece, 14-18 September 2009</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>J.Phys.Conf.Ser.222:012051,2010</arxiv:journal_ref>
+    <author>
+      <name>Pietro Menotti</name>
+    </author>
+    <arxiv:doi>10.1088/1742-6596/222/1/012051</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1742-6596/222/1/012051" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.01484v1</id>
+    <title>Length-constrained curve diffusion flow for open curves with endpoints on two intersecting lines</title>
+    <updated>2026-05-31T22:56:41Z</updated>
+    <link href="https://arxiv.org/abs/2606.01484v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.01484v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the curve diffusion flow for open planar curves whose endpoints are constrained to lie on two fixed straight lines that intersect at an angle $θ(\in(0,π)) $. For every such angle, we prove that under suitable initial conditions the flow exists globally in time. Moreover, we show that the evolving curve converges - exponentially and in the smooth topology - to the circular arc of a sector whose central angle is exactly $θ$ and whose arc length equals that of the initial curve. This result reveals how a length-preserving fourth-order geometric flow can straighten out a curve's shape while respecting boundary constraints, ultimately driving it toward a unique equilibrium: the circular arc spanning the prescribed angle. This provides a complete description of the long-time behaviour of this fourth-order geometric flow with mixed boundary conditions.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-31T22:56:41Z</published>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Qiyuan Cheng</name>
+    </author>
+    <author>
+      <name>Shunzi Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.00501v1</id>
+    <title>Re-factorising a QRT map</title>
+    <updated>2019-06-02T23:12:38Z</updated>
+    <link href="https://arxiv.org/abs/1906.00501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.00501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A QRT map is the composition of two involutions on a biquadratic curve: one switching the $x$-coordinates of two intersection points with a given horizontal line, and the other switching the $y$-coordinates of two intersections with a vertical line. Given a QRT map, a natural question is to ask whether it allows a decomposition into further involutions. Here we provide new answers to this question and show how they lead to a new class of maps, as well as known HKY maps and quadrirational Yang-Baxter maps.</summary>
+    <category term="nlin.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-02T23:12:38Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="nlin.SI"/>
+    <author>
+      <name>Nalini Joshi</name>
+    </author>
+    <author>
+      <name>Pavlos Kassotakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.11112v1</id>
+    <title>Radius of Information for Two Intersected Centered Hyperellipsoids and Implications in Optimal Recovery from Inaccurate Data</title>
+    <updated>2024-01-20T04:18:40Z</updated>
+    <link href="https://arxiv.org/abs/2401.11112v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.11112v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For objects belonging to a known model set and observed through a prescribed linear process, we aim at determining methods to recover linear quantities of these objects that are optimal from a worst-case perspective. Working in a Hilbert setting, we show that, if the model set is the intersection of two hyperellipsoids centered at the origin, then there is an optimal recovery method which is linear. It is specifically given by a constrained regularization procedure whose parameters, short of being explicit, can be precomputed by solving a semidefinite program. This general framework can be swiftly applied to several scenarios: the two-space problem, the problem of recovery from $\ell_2$-inaccurate data, and the problem of recovery from a mixture of accurate and $\ell_2$-inaccurate data. With more effort, it can also be applied to the problem of recovery from $\ell_1$-inaccurate data. For the latter, we reach the conclusion of existence of an optimal recovery method which is linear, again given by constrained regularization, under a computationally verifiable sufficient condition. Experimentally, this condition seems to hold whenever the level of $\ell_1$-inaccuracy is small enough. We also point out that, independently of the inaccuracy level, the minimal worst-case error of a linear recovery method can be found by semidefinite programming.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-20T04:18:40Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Simon Foucart</name>
+    </author>
+    <author>
+      <name>Chunyang Liao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.12434v3</id>
+    <title>Moduli Space of Sheaves and Categorified Commutator of Functors</title>
+    <updated>2026-06-09T13:00:03Z</updated>
+    <link href="https://arxiv.org/abs/2112.12434v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.12434v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a weak categorification of the quantum toroidal algebra action on the Grothendieck group of moduli space of stable (or framed) sheaves over an algebraic surface, which is constructed by Schiffmann-Vasserot and Neguţ. The new ingredient is two intersection-theoretic descriptions of the quadruple moduli space of stable sheaves.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-23T09:54:29Z</published>
+    <arxiv:comment>The exposition is significantly improved, and many details are added</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Yu Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.03585v1</id>
+    <title>Note on the diversity of intersecting families</title>
+    <updated>2019-03-07T10:47:40Z</updated>
+    <link href="https://arxiv.org/abs/1903.03585v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.03585v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $n=2k+1$ be odd with $k\geq3$. In this note, we give two intersecting families with diversity larger than $\sum_{i=k+1}^{2k} \binom {2k}{i}$, which disprove a conjecture of Huang.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-07T10:47:40Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Xiaomei Chen</name>
+    </author>
+    <author>
+      <name>Peng Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.05520v2</id>
+    <title>From Heisenberg uniqueness pairs to properties of the Helmholtz and Laplace equations</title>
+    <updated>2019-05-02T14:49:11Z</updated>
+    <link href="https://arxiv.org/abs/1711.05520v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.05520v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The aim of this paper is to establish uniqueness properties of solutions of the Helmholtz and Laplace equations. In particular, we show that if two solutions of such equations on a domain of R d agree on two intersecting d -- 1-dimensional submanifolds in generic position, then they agree everywhere.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-15T12:25:19Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Journal of Mathematical Analysis and Applications, Elsevier, 2019, 469 (1), pp.202-219. \&amp;\#x27E8;10.1016/j.jmaa.2018.09.008\&amp;\#x27E9</arxiv:journal_ref>
+    <author>
+      <name>Aingeru Fernandez-Bertolin</name>
+      <arxiv:affiliation>IMB</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Karlheinz Gröchenig</name>
+      <arxiv:affiliation>IMB</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Philippe Jaming</name>
+      <arxiv:affiliation>IMB</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.06563v4</id>
+    <title>Goldman bracket and length equivalent filling curves</title>
+    <updated>2017-01-12T05:51:19Z</updated>
+    <link href="https://arxiv.org/abs/1511.06563v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.06563v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A pair of distinct free homotopy classes of closed curves in an orientable surface $F$ with negative Euler characteristic is said to be length equivalent if for any hyperbolic structure on $F$, the length of the geodesic representative of one class is equal to the length of the geodesic representative of the other class. Suppose $α$ and $β$ are two intersecting oriented closed curves on $F$ and $P$ and $Q$ are any two intersection points between them. If the two terms $\langleα*_Pβ\rangle$ and $\langleα*_Qβ\rangle$ in $[\langleα\rangle,\langleβ\rangle]$, the Goldman bracket between them, are the same, then we construct infinitely many pairs of length equivalent curves in $F.$ These pairs correspond to the terms of the Goldman bracket between a power of $α$ and $β$. As a special case, our construction shows that given a self-intersecting geodesic $α$ of $F$ and any self-intersection point $P$ of $α$, we get a sequence of such pairs. Furthermore if $α$ is a filling curve then these pairs are also filling.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-20T11:38:08Z</published>
+    <arxiv:comment>11 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Arpan Kabiraj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9803260v2</id>
+    <title>Branes at angles and calibrated geometry</title>
+    <updated>1998-04-21T23:50:35Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9803260v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9803260v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In a recent paper, Ohta and Townsend studied the conditions which must be satisfied for a configuration of two intersecting M5-branes at angles to be supersymmetric. In this paper we extend this result to any number of M5-branes or any number of M2-branes. This is accomplished by interpreting their results in terms of calibrated geometry, which is of independent interest.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-03-31T18:00:59Z</published>
+    <arxiv:comment>16 pages, LaTeX2e (Minor correction in next to last paragraph of section 5.2)</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 9804:012,1998</arxiv:journal_ref>
+    <author>
+      <name>BS Acharya</name>
+    </author>
+    <author>
+      <name>JM Figueroa-O'Farrill</name>
+    </author>
+    <author>
+      <name>B Spence</name>
+    </author>
+    <arxiv:doi>10.1088/1126-6708/1998/04/012</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1126-6708/1998/04/012" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9710129v1</id>
+    <title>Supersymmetry of M-Branes at Angles</title>
+    <updated>1997-10-16T02:23:23Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9710129v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9710129v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We determine the possible fractions of supersymmetry preserved by two intersecting M-5-branes. These include the fractions 3/32 and 5/32 which have not occurred previously in intersecting brane configurations. Both occur in non-orthogonal pointlike intersections of M-5-branes but 5/32 supersymmetry is possible only for specific fixed angles.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1997-10-16T02:23:23Z</published>
+    <arxiv:comment>11 pages, Latex</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys.Lett. B418 (1998) 77-84</arxiv:journal_ref>
+    <author>
+      <name>Nobuyoshi Ohta</name>
+    </author>
+    <author>
+      <name>Paul K. Townsend</name>
+    </author>
+    <arxiv:doi>10.1016/S0370-2693(97)01396-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/S0370-2693(97)01396-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.03465v2</id>
+    <title>Generation of High Order Harmonics in Heisenberg-Euler Electrodynamics</title>
+    <updated>2021-09-20T16:19:41Z</updated>
+    <link href="https://arxiv.org/abs/2106.03465v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.03465v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High order harmonic generation by extremely intense, interacting, electromagnetic waves in the quantum vacuum is investigated within the framework of the Heisenberg-Euler formalism. Two intersecting plane waves of finite duration are considered in the case of general polarizations. Detailed finite expressions are obtained for the case where only the first Poincaré invariant does not vanish. Yields of high harmonics in this case are most effective.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-07T09:47:11Z</published>
+    <arxiv:comment>12 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Pavel Sasorov</name>
+    </author>
+    <author>
+      <name>Francesco Pegoraro</name>
+    </author>
+    <author>
+      <name>Timur Esirkepov</name>
+    </author>
+    <author>
+      <name>Sergei Bulanov</name>
+    </author>
+    <arxiv:doi>10.1088/1367-2630/ac28cb</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1367-2630/ac28cb" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39116v1</id>
+    <title>Some results on intersecting families of triangulations</title>
+    <updated>2026-10-29T01:01:20Z</updated>
+    <link href="https://arxiv.org/abs/2610.39116v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39116v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kalai conjectured that the largest intersecting family of triangulations of an $n$-gon is the family consisting of all triangulations that contain a fixed ear (a chord of length $2$). What happens if we strengthen the intersecting condition to the condition that any two of the triangulations must intersect on a chord from a specified family of chords -- for example, what if any two triangulations intersect on a chord from some fixed point of the $n$-gon, or intersect on an ear?
+  In this paper we verify Kalai's conjecture for families of triangulations in which any two intersect on a chord from some fixed point. We also show that any ear-intersecting family of triangulations has size at most $T_{n-1} +T_{n-3} = T_{n-1}(17/16 + o(1))$, where $T_{n-1}$ is the upper bound in Kalai's conjecture, namely the number of triangulations of an $(n-1)$-gon. This is based on an exact upper bound of $T_{n-1}$ for the size of a family of triangulations in which any two intersect on some ear from the set of all ears with one ear excluded.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T01:01:20Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Imre Leader</name>
+    </author>
+    <author>
+      <name>Ta Sheng Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9903108v2</id>
+    <title>Branes at Angles from DBI Action</title>
+    <updated>2000-04-03T17:02:42Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9903108v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9903108v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we investigate about several configurations of two intersecting branes at arbitrary angles. We choose the viewpoint of a brane source and a brane probe and use the low-energy dynamics of p-branes. For each p-brane this dynamics is governed by a generic DBI action including a WZ term, which couples to the SUGRA background of the other brane. The analysis naturally reveals two types of configurations: the ``marginal'' and the ``non-marginal'' ones. We specify possible configurations for a pair of similar or non-similar branes in either of these two categories. In particular, for two similar branes at angles, this analysis reveals that all the marginal configurations are specified by SU(2) angles while the non-marginal configurations are specified by $Sp(2)$ angles. On the other hand, we find that no other configuration of two intersecting branes at non-trivial angles can be constructed out of flat p-branes. So in particular, two non-similar branes can only be found in an orthogonal configuration. In this case the intersection rules for either of the marginal or non-marginal configurations are derived, which thereby provide interpretations for the known results from supergravity.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-03-11T19:10:11Z</published>
+    <arxiv:comment>Latex file, 19 pages, 1 ps figure, the section on the non-marginal configurations of parallel branes has been modified and some other references have been included</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Reza Abbaspur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.2819v1</id>
+    <title>High-energy high-luminosity electron-ion collider eRHIC</title>
+    <updated>2011-09-13T15:03:31Z</updated>
+    <link href="https://arxiv.org/abs/1109.2819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.2819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we describe a future electron-ion collider (EIC), based on the existing Relativistic Heavy Ion Collider (RHIC) hadron facility, with two intersecting superconducting rings, each 3.8 km in circumference. A new ERL accelerator, which provide 5-30 GeV electron beam, will ensure 10^33 to 10^34 cm^-2 s^-1 level luminosity.</summary>
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-13T15:03:31Z</published>
+    <arxiv:primary_category term="physics.acc-ph"/>
+    <author>
+      <name>Vladimir N. Litvinenko</name>
+    </author>
+    <author>
+      <name>Joanne Beebe-Wang</name>
+    </author>
+    <author>
+      <name>Sergei Belomestnykh</name>
+    </author>
+    <author>
+      <name>Ilan Ben-Zvi</name>
+    </author>
+    <author>
+      <name>Michael M. Blaskiewicz</name>
+    </author>
+    <author>
+      <name>Rama Calaga</name>
+    </author>
+    <author>
+      <name>Xiangyun Chang</name>
+    </author>
+    <author>
+      <name>Alexei Fedotov</name>
+    </author>
+    <author>
+      <name>David Gassner</name>
+    </author>
+    <author>
+      <name>Lee Hammons</name>
+    </author>
+    <author>
+      <name>Harald Hahn</name>
+    </author>
+    <author>
+      <name>Yue Hao</name>
+    </author>
+    <author>
+      <name>Ping He</name>
+    </author>
+    <author>
+      <name>William Jackson</name>
+    </author>
+    <author>
+      <name>Animesh Jain</name>
+    </author>
+    <author>
+      <name>Elliott C. Johnson</name>
+    </author>
+    <author>
+      <name>Dmitry Kayran</name>
+    </author>
+    <author>
+      <name>Jrg Kewisch</name>
+    </author>
+    <author>
+      <name>Yun Luo</name>
+    </author>
+    <author>
+      <name>George Mahler</name>
+    </author>
+    <author>
+      <name>Gary McIntyre</name>
+    </author>
+    <author>
+      <name>Wuzheng Meng</name>
+    </author>
+    <author>
+      <name>Michiko Minty</name>
+    </author>
+    <author>
+      <name>Brett Parker</name>
+    </author>
+    <author>
+      <name>Alexander Pikin</name>
+    </author>
+    <author>
+      <name>Eduard Pozdeyev</name>
+    </author>
+    <author>
+      <name>Vadim Ptitsyn</name>
+    </author>
+    <author>
+      <name>Triveni Rao</name>
+    </author>
+    <author>
+      <name>Thomas Roser</name>
+    </author>
+    <author>
+      <name>John Skaritka</name>
+    </author>
+    <author>
+      <name>Brian Sheehy</name>
+    </author>
+    <author>
+      <name>Steven Tepikian</name>
+    </author>
+    <author>
+      <name>Yatming Than</name>
+    </author>
+    <author>
+      <name>Dejan Trbojevic</name>
+    </author>
+    <author>
+      <name>Evgeni Tsentalovich</name>
+    </author>
+    <author>
+      <name>Nicholaos Tsoupas</name>
+    </author>
+    <author>
+      <name>Joseph Tuozzolo</name>
+    </author>
+    <author>
+      <name>Gang Wang</name>
+    </author>
+    <author>
+      <name>Stephen Webb</name>
+    </author>
+    <author>
+      <name>Qiong Wu</name>
+    </author>
+    <author>
+      <name>Wencan Xu</name>
+    </author>
+    <author>
+      <name>Anatoly Zelenski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.09706v1</id>
+    <title>Approximate Green's Function for the Conductivity Equation With Conormal Coefficient</title>
+    <updated>2016-05-31T16:38:09Z</updated>
+    <link href="https://arxiv.org/abs/1605.09706v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.09706v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct an approximate Green's function for $L_γ=\nabla \cdot γ(x) \nabla u(x)$, which belongs to a class of Fourier Integral Operators (FIOs) associated to two canonical relations. This leads to analysis of the composition of two FIOs, associated to a canonical relation with a zero section problem. The resulting composition is a sum of two FIOs, each associated to two intersecting canonical relations.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-31T16:38:09Z</published>
+    <arxiv:comment>29 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Denitza Ivanova Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/9510040v1</id>
+    <title>Covariant double-null dynamics: $(2+2)$-splitting of the Einstein equations</title>
+    <updated>1995-10-19T21:41:54Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/9510040v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/9510040v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The paper develops a $(2+2)$-imbedding formalism adapted to a double foliation of spacetime by a net of two intersecting families of lightlike hypersurfaces. The formalism is two-dimensionally covariant, and leads to simple, geometrically transparent and tractable expressions for the Einstein field equations and the Einstein-Hilbert action, and it should find a variety of applications. It is applied here to elucidate the structure of the characteristic initial-value problem of general relativity.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1995-10-19T21:41:54Z</published>
+    <arxiv:comment>22 pages, latex, one figure in a separate file</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Class.Quant.Grav. 13 (1996) 2211-2230</arxiv:journal_ref>
+    <author>
+      <name>P. R. Brady</name>
+    </author>
+    <author>
+      <name>S. Droz</name>
+    </author>
+    <author>
+      <name>W. Israel</name>
+    </author>
+    <author>
+      <name>S. M. Morsink</name>
+    </author>
+    <arxiv:doi>10.1088/0264-9381/13/8/015</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0264-9381/13/8/015" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/0304027v2</id>
+    <title>Quantum Interference to Measure Spacetime Curvature: A Proposed Experiment at the Intersection of Quantum Mechanics and General Relativity</title>
+    <updated>2003-04-07T21:54:30Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/0304027v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/0304027v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  An experiment in Low Earth Orbit (LEO) is proposed to measure components of the Riemann curvature tensor using atom interferometry. We show that the difference in the quantum phase $Δφ$ of an atom that can travel along two intersecting geodesics is given by $mR_{0i0j}/\hbar$ times the spacetime volume contained within the geodesics. Our expression for $Δφ$ also holds for gravitational waves in the long wavelength limit.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-04-06T03:41:18Z</published>
+    <arxiv:comment>7 pages LaTeXed with RevTeX 4.0, 2 figures. Submitted to the 2003 Gravity Research Foundation Essay Contest</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Int.J.Mod.Phys.D12:1627-1632,2003</arxiv:journal_ref>
+    <author>
+      <name>Raymond Y. Chiao</name>
+    </author>
+    <author>
+      <name>Achilles D. Speliotopoulos</name>
+    </author>
+    <arxiv:doi>10.1142/S0218271803003943</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0218271803003943" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.02061v2</id>
+    <title>A Note on the Phase Retrieval of Holomorphic Functions</title>
+    <updated>2020-10-06T08:21:25Z</updated>
+    <link href="https://arxiv.org/abs/2009.02061v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.02061v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that if f and g are holomorphic functions on an open connected domain, with the same moduli on two intersecting segments, then f = g up to the multiplication of a unimodular constant, provided the segments make an angle that is an irrational multiple of $π$. We also prove that if f and g are functions in the Nevanlinna class, and if |f | = |g| on the unit circle and on a circle inside the unit disc, then f = g up to the multiplication of a unimodular constant.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-04T08:29:16Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Can. Math. Bull. 64 (2021) 779-786</arxiv:journal_ref>
+    <author>
+      <name>Rolando Perez</name>
+      <arxiv:affiliation>IMB</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.4153/S000843952000082X</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4153/S000843952000082X" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1108.5635v1</id>
+    <title>Representing a cubic graph as the intersection graph of axis-parallel boxes in three dimensions</title>
+    <updated>2011-08-29T16:26:54Z</updated>
+    <link href="https://arxiv.org/abs/1108.5635v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1108.5635v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that every graph of maximum degree 3 can be represented as the intersection graph of axis parallel boxes in three dimensions, that is, every vertex can be mapped to an axis parallel box such that two boxes intersect if and only if their corresponding vertices are adjacent. In fact, we construct a representation in which any two intersecting boxes just touch at their boundaries. Further, this construction can be realized in linear time.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-08-29T16:26:54Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Abhijin Adiga</name>
+    </author>
+    <author>
+      <name>L. Sunil Chandran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9906203v2</id>
+    <title>Supergravity Solution for M5-brane Intersection</title>
+    <updated>1999-07-06T09:03:48Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9906203v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9906203v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Supergravity solution describing two intersecting M5-branes is presented. The branes are fixed in the relative transverse directions and are delocalized along the overall transverse ones. The intersection can be smoothed, so that the M5-branes present one holomorphic cycle. We also obtain a solution corresponding to an M5-brane on a holomorphic cycle of multi-Taub-NUT space. All these solutions preserve 1/4 of supersymmetry.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-06-25T23:22:18Z</published>
+    <arxiv:comment>13 pages, LaTeX, references and some comments added</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Sergey A. Cherkis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0812.3460v2</id>
+    <title>String coupling and interactions in type IIB matrix model</title>
+    <updated>2009-05-14T08:35:35Z</updated>
+    <link href="https://arxiv.org/abs/0812.3460v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0812.3460v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We investigate the interactions of closed strings in IIB matrix model. The basic interaction of the closed superstring is realized by the recombination of two intersecting strings. Such interaction is investigated in IIB matrix model via two dimensional noncommutative gauge theory in the IR limit. By estimating the probability of the recombination, we identify the string coupling g_s in IIB matrix model. We confirm that our identification is consistent with matrix string theory.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-12-18T09:38:25Z</published>
+    <arxiv:comment>9 pages, 3 figures, minor revisions</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys.Rev.D79:106002,2009</arxiv:journal_ref>
+    <author>
+      <name>Yoshihisa Kitazawa</name>
+    </author>
+    <author>
+      <name>Satoshi Nagaoka</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.79.106002</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.79.106002" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.03975v3</id>
+    <title>The classification of Boolean degree $1$ functions in high-dimensional finite vector spaces</title>
+    <updated>2024-05-26T05:40:33Z</updated>
+    <link href="https://arxiv.org/abs/2312.03975v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.03975v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We classify the Boolean degree $1$ functions of $k$-spaces in a vector space of dimension $n$ (also known as Cameron-Liebler classes) over the field with $q$ elements for $n \geq n_0(k, q)$. This also implies that two-intersecting sets with respect to $k$-spaces do not exist for $n \geq n_0(k, q)$. Our main ingredient is the Ramsey theory for geometric lattices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-07T01:20:39Z</published>
+    <arxiv:comment>12 pages; version accepted by the AMS Proceedings</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.6844v1</id>
+    <title>The Goursat Problem for the Einstein-Vlasov System: (I) The Initial Data Constraints</title>
+    <updated>2011-09-30T15:00:47Z</updated>
+    <link href="https://arxiv.org/abs/1109.6844v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.6844v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show how to assign, on two intersecting null hypersurfaces, initial data for the Einstein-Vlasov system in harmonic coordinates. As all the components of the metric appear in each component of the stress-energy tensor, the hierarchical method of Rendall can not apply strictly speaking. To overcome this difficulty, an additional assumption have been imposed to the metric on the initial hypersurfaces. Consequently, the distribution function is constrained to satisfy some integral equations on the initial hypersurfaces.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-30T15:00:47Z</published>
+    <arxiv:comment>20 pages, No figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Tadmon Calvin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1204.4830v1</id>
+    <title>Geometry of entanglement witnesses parameterized by SO(3) group</title>
+    <updated>2012-04-21T17:38:40Z</updated>
+    <link href="https://arxiv.org/abs/1204.4830v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1204.4830v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We characterize a set of positive maps in matrix algebra of 4x4 complex matrices. Equivalently, we provide a subset of entanglement witnesses parameterized by the rotation group SO(3). Interestingly, these maps/witnesses define two intersecting convex cones in the 3-dimensional parameter space. The existence of two cones is related to the topological structure of the underlying orthogonal group. We perform detailed analysis of the corresponding geometric structure.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-04-21T17:38:40Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Open Sys. Inf. Dyn. 19, 1250020 (2012)</arxiv:journal_ref>
+    <author>
+      <name>Dariusz Chruściński</name>
+    </author>
+    <author>
+      <name>Filip A. Wudarski</name>
+    </author>
+    <arxiv:doi>10.1142/S1230161212500205</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S1230161212500205" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1603.01677v1</id>
+    <title>Characteristic Initial Value Problem for Spherically Symmetric Barotropic Flow</title>
+    <updated>2016-03-05T04:03:14Z</updated>
+    <link href="https://arxiv.org/abs/1603.01677v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1603.01677v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the equations of motion for a barotropic fluid in spherical symmetric flow. Making use of the Riemann invariants we consider the characteristic form of these equations. In a first part, we show that the resulting constraint equations along characteristics can be solved globally away from the center of symmetry. In a second part, given data on two intersecting characteristics, we show existence and uniqueness of a smooth solution in a neighborhood in the future of these characteristics.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-03-05T04:03:14Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>André Lisibach</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cond-mat/0501432v1</id>
+    <title>Depletion interactions of non-spherical colloidal particles in polymer solutions</title>
+    <updated>2005-01-18T17:35:41Z</updated>
+    <link href="https://arxiv.org/abs/cond-mat/0501432v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cond-mat/0501432v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider anisotropic colloidal particles immersed in a solution of long, flexible, and nonadsorbing polymers. For the dumbbell shapes of recently synthesized particles consisting of two intersecting spheres and for lens-shaped particles with spherical surfaces we calculate the isotropic and anisotropic interaction parameters that determine the immersion free energy and the orientation-dependent depletion interaction between particles that are induced by the polymers. Exact results are obtained for random-walk like (ideal) polymer chains.</summary>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-01-18T17:35:41Z</published>
+    <arxiv:primary_category term="cond-mat.stat-mech"/>
+    <author>
+      <name>E. Eisenriegler</name>
+    </author>
+    <author>
+      <name>A. Bringer</name>
+    </author>
+    <arxiv:doi>10.1088/0953-8984/17/20/005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0953-8984/17/20/005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0408363v1</id>
+    <title>Three Colorability of an Arrangement Graph of Great Circles</title>
+    <updated>2004-08-26T06:41:31Z</updated>
+    <link href="https://arxiv.org/abs/math/0408363v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0408363v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Stan Wagon asked the following in 2000. Is every zonohedron face 3-colorable when viewed as a planar map? An equivalent question, under a different guise, is the following: is the arrangement graph of great circles on the sphere always vertex 3-colorable? (The arrangement graph has a vertex for each intersection point, and an edge for each arc directly connecting two intersection points.) Assume that no three circles meet at a point, so that this arrangement graph is 4-regular. In this note we have shown that all arrangement graphs defined as above are 3-colorable.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-08-26T06:41:31Z</published>
+    <arxiv:comment>6 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>I. Cahit</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.14873v2</id>
+    <title>Lessons from discrete light-cone quantization for physics at null infinity: Bosons in two dimensions</title>
+    <updated>2024-05-20T19:09:36Z</updated>
+    <link href="https://arxiv.org/abs/2401.14873v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.14873v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by issues in the context of asymptotically flat spacetimes at null infinity, we discuss in the simplest example of a massless scalar field in two dimensions several subtleties that arise when setting up the canonical formulation on a single or on two intersecting null hyperplanes with a special emphasis on the infinite-dimensional global and conformal symmetries and their canonical generators, the free data, a consistent treatment of zero modes, matching conditions, and implications for quantization of massless versus massive fields.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-26T13:59:38Z</published>
+    <arxiv:comment>52 pages, 3 figures, cosmetic changes</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Glenn Barnich</name>
+    </author>
+    <author>
+      <name>Sucheta Majumdar</name>
+    </author>
+    <author>
+      <name>Simone Speziale</name>
+    </author>
+    <author>
+      <name>Wen-Di Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.06201v1</id>
+    <title>Exotic Steiner Chains in Miquelian Möbius Planes</title>
+    <updated>2018-11-15T06:39:25Z</updated>
+    <link href="https://arxiv.org/abs/1811.06201v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.06201v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the Euclidean plane, two intersecting circles or two circles which are tangent to each other clearly do not carry a finite Steiner chain. However, in this paper we will show that such exotic Steiner chains exist in finite Miquelian Möbius planes of odd order. We state and prove explicit conditions in terms of the order of the plane and the capacitance of the two carrier circles $C_1$ and $C_2$ for the existence, length, and number of Steiner chains carried by $C_1$ and $C_2$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-15T06:39:25Z</published>
+    <arxiv:comment>21 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Norbert Hungerbühler</name>
+    </author>
+    <author>
+      <name>Gideon Villiger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.00724v1</id>
+    <title>Active-set Newton methods and partial smoothness</title>
+    <updated>2019-02-02T14:15:10Z</updated>
+    <link href="https://arxiv.org/abs/1902.00724v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.00724v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diverse optimization algorithms correctly identify, in finite time, intrinsic constraints that must be active at optimality. Analogous behavior extends beyond optimization to systems involving partly smooth operators, and in particular to variational inequalities over partly smooth sets. As in classical nonlinear programming, such active-set structure underlies the design of accelerated local algorithms of Newton type. We formalize this idea in broad generality as a simple linearization scheme for two intersecting manifolds.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-02T14:15:10Z</published>
+    <arxiv:comment>21 pages, 0 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Adrian S. Lewis</name>
+    </author>
+    <author>
+      <name>Calvin Wylie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1701.00500v1</id>
+    <title>A characterization of Gromov hyperbolicity via quasigeodesic subspaces</title>
+    <updated>2017-01-02T19:10:56Z</updated>
+    <link href="https://arxiv.org/abs/1701.00500v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1701.00500v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>By a geodesic subspace of a metric space $X$ we mean a subset $A$ of $X$ such that any two points in $A$ can be connected by a geodesic in $A$. It is easy to check that a geodesic metric space $X$ is an $\mathbb{R}$-tree (that is, a $0$-hyperbolic space in the sense of Gromov) if and only if the union of any two intersecting geodesic subspaces is again a geodesic subspace. In this paper, we prove an analogous characterization of general Gromov hyperbolic spaces, where we replace geodesic subspaces by quasigeodesic subspaces.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-01-02T19:10:56Z</published>
+    <arxiv:primary_category term="math.MG"/>
+    <author>
+      <name>Thomas Weighill</name>
+    </author>
+  </entry>
+</feed>

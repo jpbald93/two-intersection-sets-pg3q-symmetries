@@ -1,0 +1,8 @@
+{"case": "p41", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 0.0}
+{"case": "p13", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 0.77}
+{"case": "p7", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 0.01}
+{"case": "p5a", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 9.63}
+{"case": "p5c", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 188.78}
+{"case": "p2a_frame", "solver": "Glucose4, aux-free truth-table encoding", "result": "TIMEOUT", "seconds": 900.36}
+{"case": "p5b", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 921.43}
+{"case": "p2a_V2_Q1", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 180.85}

@@ -1,0 +1,4 @@
+# console output of: python3 sym25.py   (3 Dec 2026)
+control: order 313, values {0,1,2}, size 626: OPTIMAL (0.1s, 52 orbits, 990 line orbits)
+order 313 (Singer type), type (8,13), |K| = 6573: INFEASIBLE (3.8s, 52 orbits, 990 line orbits)
+order 313 (Singer type), type (8,13), |K| = 6448: INFEASIBLE (0.0s, 52 orbits, 990 line orbits)

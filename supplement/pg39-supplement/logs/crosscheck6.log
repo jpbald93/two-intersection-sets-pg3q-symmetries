@@ -1,0 +1,11 @@
+[SAT cross-check] biaxial #22 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 4, 7, 9) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 13s, total 17s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #23 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 4, 7, 9) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 10s, total 25s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #24 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 4, 7, 9) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 11s, total 16s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #25 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 4, 7, 9) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 11s, total 18s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #26 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 12s, total 16s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #27 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 11s, total 15s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #28 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 10s, total 15s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #29 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 11s, total 15s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #30 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 13s, total 17s, 420 orbits, 637211 vars, 8509638 clauses)
+[SAT cross-check] biaxial #31 (5,5) A1=(0, 1, 2, 4, 6) A2=(0, 2, 3, 4, 5) |sec|=35 (CP-SAT said INFEASIBLE): UNSAT (build 11s, total 15s, 420 orbits, 637211 vars, 8509638 clauses)
+case biaxial finished in 173s

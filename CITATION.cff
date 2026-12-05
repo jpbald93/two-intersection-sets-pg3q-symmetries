@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Symmetries of two-intersection sets with respect to lines in PG(3,q), q an odd square: general restrictions, the case q = 25, and a check for q = 9"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: Bald
+    given-names: Josh
+    email: jpbald93@gmail.com
+    affiliation: "Independent researcher, Ontario, Canada"
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+repository-code: "https://github.com/jpbald93/two-intersection-sets-pg3q-symmetries"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-05"

@@ -1,0 +1,13 @@
+| # | item | verdict (CORRECT / WRONG / NEW ERROR) | reason |
+|---|---|---|---|
+| 1 | Reject the homology-sum objection | CORRECT | The numerators over \(320\) sum to \(667\), giving \(24012\). Replacing \(11/40\) by a second \(11/80\) gives exactly \(22428\). |
+| 2 | Reject the line-count objection | CORRECT | There are \(651=21\cdot31\) lines through \(P_0\). If \(a\) classes are 13-lines, the incidence sum is \(31(21\cdot8+5a)=6573+650[P_0\in K]\), giving \(a=8+5[P_0\in K]\). |
+| 3 | Reject the parity objection | CORRECT | \(N_{\rm odd}(\pi)\equiv4x\equiv0\pmod2\), so of \(x,x+3\) only \(x\) works for even \(x\), and only \(x+3\) for odd \(x\). Notation: \(\pi\cong\mathrm{PG}(2,3)\), not \(B\); \(B\cong\mathrm{PG}(3,3)\). |
+| 4 | Theorem B(1)–(3) | CORRECT | The orbit congruences give the stated section and centre tests. In (2) the relevant Singer subgroup acts by \(\mathbb F_{s^3}^{*}/\mathbb F_s^{*}\), giving Baer-subplane orbits. |
+| 5 | Theorem B(4) | CORRECT | Each point outside \(B\) lies on one extended Baer line; each point of \(B\) lies on \(s^2+s+1\) such lines, or \(s+1\) within a Baer plane. Subtracting the excess counts gives both identities. Local pair feasibility is not asserted to imply global existence. |
+| 6 | Smaller-section remark | CORRECT | A line has one \((s+1)\)-point intersection with the partition and singleton intersections elsewhere. Thus eight of the 21 orbits give type \((8,13)\), with \(\binom{21}{8}=203490\) choices. The label \(26_0\) needs its classification source or definition to be checked. |
+| 7 | Order-7 proposition: mathematical reduction | CORRECT | The cubic block and Sylow arguments reduce the problem to \(H\). Summing the three translates gives the stated constraints on \(An\); the pivot enumeration is exhaustive **if** the reported rank is 16. |
+| 8 | Order-7 proposition: computational attribution | CORRECT | CP-SAT and CaDiCaL are described as separate infeasibility checks, not as sources of the geometric reduction. The excerpt alone does **not** verify the rank, enumeration totals, solver runs or timings; those require the computation artifacts. |
+| 9 | Invariants table | CORRECT | The incidence counts and code weights agree. The graph eigenvalue pairs \((55,-26)\) and \((28,-53)\) give the displayed graph parameters; dividing the 5-line totals by \(91\) gives \(32,41\). |
+
+VERDICT: Uphold all three rejections. No new mathematical error identified. The \(26_0\) designation and the reported computational results are not independently authenticated by the supplied text.

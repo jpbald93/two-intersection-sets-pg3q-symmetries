@@ -1,0 +1,549 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,array}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{theoremC}{Theorem C}
+\newtheorem*{theoremD}{Theorem D}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\PG}{\mathrm{PG}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\PGaL}{\mathrm{P\Gamma L}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\GaL}{\Gamma\mathrm{L}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Stab}{\mathrm{Stab}}
+\newcommand{\unsat}{\textsc{unsat}}
+
+\title[Two-intersection sets w.r.t.\ lines]{Two-intersection sets with respect to lines\\ in three-dimensional spaces of odd square order:\\ plane sections, symmetry, and the case $q=9$}
+\author{Josh Bald}
+\date{Draft v3, 4 December 2026}
+
+\begin{document}
+\begin{abstract}
+A set of points of a projective space is a two-intersection set with respect to lines if every line meets it in one of exactly two sizes. By a theorem of Tallini Scafati, a non-trivial example in $\PG(3,q)$ forces $q=s^2$ to be an odd square and the type to be $(m,m+s)$ with $m=(s-1)^2/2$. No example is known.
+For general $q$ we give closed forms for the two possible sizes, the two possible plane-section sizes and the associated Cameron--Liebler parameters, and we show that such a set is not fixed by any collineation of order $p=\mathrm{char}\,\F_q$, nor by any collineation of prime order dividing $q+1$ that fixes a Desarguesian spread line-wise, and that a collineation of odd prime order dividing $q^2+1$ forces the larger size. The arithmetic core of these results is formalised in Lean~4.
+For $q=9$, where the sets have type $(2,5)$ and size $260$ or $287$, we classify the possible plane sections (three of size $26$ and seven of size $35$ up to $\PGaL(3,9)$) and prove, by two independent computations, that such a set would have trivial stabiliser in $\PGaL(4,9)$. This is consistent with, and independently checks a large part of, a recent computer-assisted proof by Marshall that no such set exists. For general odd square $q$ we further show (Theorem~D) that an element of prime order acting as a Singer-type collineation on an invariant plane determines the size of the set and the type of that plane section, and in the Baer-subplane case the line intersections through its fixed point; that the centre of a homology of odd prime order lies in the set or not according as the order divides $\sqrt q+1$ or $\sqrt q-1$; and that a Baer involution forces parity identities in the fixed subgeometry. For $q=25$ we record the first computations: the Singer-type and spread-type symmetries are excluded; no such set admits a collineation of order $7$, which we prove by an exhaustive search on an invariant plane section made feasible by working modulo $5$ in a quotient of the Singer group (the same method excludes collineations of order $43$ for $q=49$); the smaller plane sections are realised by unions of Baer subplanes; and the remaining elements of orders $13$ and $31$ are reduced to explicit three-dimensional problems, for order $13$ after determining all invariant plane sections. We also note that sets of this type in $\PG(4,q)$ are exactly the Cameron--Liebler line classes of $\PG(4,q)$ whose solid sections take two parameters.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $q$ be a prime power. A set $K$ of points of $\PG(r,q)$ is \emph{of type $(m,n)$} with respect to lines, $0\le m<n\le q+1$, if every line meets $K$ in $m$ or $n$ points and both values occur. A point (type $(0,1)$), a hyperplane (type $(1,q+1)$) and their complements are the trivial examples.
+In projective planes such sets are plentiful: unitals, Baer subplanes, maximal arcs and many sporadic sets; for the planes of order $9$ see Penttila and Royle~\cite{PR95}.
+In dimension $r\ge 3$ they are rigid. Tallini Scafati~\cite{TS72,TS76} proved that a non-trivial set of type $(m,n)$ with respect to lines forces $q$ to be an odd square, $n-m=\sqrt q$ and, up to complementation,
+\[
+m=\tfrac12(\sqrt q-1)^2,\qquad |K|=\tfrac12\Bigl(1+\tfrac{q^r-1}{q-1}(q-\sqrt q)\pm\sqrt q^{\,r}\Bigr);
+\]
+see also Calderbank and Kantor~\cite[Thm.~12.5]{CK86} and Kurz, Landjev, Pavese and Rousseva~\cite[Sec.~5]{KLPR23}. No example is known in any dimension $r\ge 3$.
+The smallest case is $q=9$, $r=3$: sets of type $(2,5)$ in $\PG(3,9)$ with $287$ or $260$ points. Ihringer's survey~\cite[Sec.~5.2]{Ih24} singles out this case, $(n,m,q)=(4,2,9)$ in his notation, and notes that it had been open for more than five decades; non-existence is known only once the dimension is large compared with $q$~\cite{Ih23}. Gavrilyuk and Matkin~\cite{GM18} observed that the $5$-secants of such a set would form a Cameron--Liebler line class with parameter $32$ or $41$ and only two point characters.
+Recently Marshall~\cite{Mar26} announced a computer-assisted proof that no set of type $(2,5)$ exists in $\PG(3,9)$, with refutation certificates checked by a formally verified proof checker; it has not yet been refereed. So, granted~\cite{Mar26}, the first open case is now $q=25$: sets of type $(8,13)$ in $\PG(3,25)$.
+
+This paper has three parts. For general odd square $q$ we prove structural and symmetry results (Theorem~C) that apply to every open case. For $q=9$ we classify the plane sections (Theorem~A) and determine the possible symmetries (Theorem~B) by two independent computations; this is an independent check of a substantial part of~\cite{Mar26}, obtained with different methods. For $q=25$ we begin the corresponding computations; in particular we show that no set of type $(8,13)$ in $\PG(3,25)$ admits a collineation of order $7$ (Proposition~\ref{prop:o7}).
+
+\begin{theoremA}
+Up to $\PGaL(3,9)$, $\PG(2,9)$ contains exactly three sets of type $(2,5)$ of size $26$, with stabilisers of orders $26$, $16$ and $80$, and exactly seven of size $35$, with stabilisers of orders $2$, $16$, $16$, $32$, $32$, $40$ and $64$. In total there are $9\,634\,464$ sets of type $(2,5)$ of size $26$ and $61\,827\,948$ of size $35$.
+\end{theoremA}
+
+\begin{theoremB}
+Let $K$ be a non-trivial two-intersection set with respect to lines in $\PG(3,9)$. Then the stabiliser of $K$ in $\PGaL(4,9)$ is trivial.
+\end{theoremB}
+
+\begin{theoremC}
+Let $q=s^2$ with $s$ odd, $p$ the characteristic, and $K$ a non-trivial set of type $(m,m+s)$, $m=\frac12(s-1)^2$, with respect to lines in $\PG(3,q)$. Then $|K|\in\{\frac12(q^2+1)(q-s+1),\ \frac12(s-1)^2(q+1)(q+s+1)\}$, every plane meets $K$ in $m(q+s+1)$ or $(m+s)(q-s+1)$ points, and
+\begin{enumerate}
+\item no collineation of order $p$ fixes $K$;
+\item no collineation of prime order dividing $q+1$ that fixes every line of a Desarguesian line spread and no point fixes $K$ (this includes every fixed-point-free involution of $\PGL(4,q)$);
+\item if a collineation of odd prime order dividing $q^2+1$ fixes $K$, then $|K|=\frac12(q^2+1)(q-s+1)$.
+\end{enumerate}
+\end{theoremC}
+
+Theorem~D in Section~\ref{sec:general2} adds restrictions for general odd square $q$ on three further kinds of collineation (Singer type on a plane, homologies of odd order, Baer involutions); Section~\ref{sec:q25} applies Theorems~C and~D to $q=25$.
+
+Theorem~A agrees with the classification reported in~\cite{Mar26}, which in turn was compared there with the tables of Penttila and Royle~\cite{PR95}. Theorem~B is implied by the non-existence result of~\cite{Mar26}; our proof of it is independent of that work and uses different reductions, so it checks the part of~\cite{Mar26} that concerns symmetric configurations. Theorem~C holds for every odd square $q$ (Section~\ref{sec:general}); for $q=9$ its part~(2) also gives a short proof for the class 5a of elements of order $5$, which Computation~A settled by computer.
+
+\medskip\noindent\textbf{How the results for $q=9$ were obtained.}
+Theorem~B is computer-assisted. It was proved twice, by two computations that share no code (Section~\ref{sec:comp}).
+Computation~A uses three different encodings and three solvers (CaDiCaL, CP-SAT, Glucose) and has DRAT certificates for its smaller runs.
+Computation~B is a re-implementation with different reductions, among them exact table constraint problems for the involutions and a planar argument for elements of order $7$, decided by CP-SAT and by CaDiCaL.
+The two computations meet at a non-trivial point: Computation~A enumerated directly the plane sections invariant under an involutory homology and under a Baer involution ($24012$ and $7452$ sets, in $19$ and $6$ orbits of the centraliser). Theorem~A, obtained independently, reproduces these four numbers exactly (Proposition~\ref{prop:invariant}).
+The computations and the first drafts were carried out with the assistance of Claude (Anthropic). All code, data and logs are in the supplementary material.
+
+\section{Parameters}\label{sec:params}
+
+Throughout $q=9$. $\PG(3,9)$ has $820$ points, $7462$ lines and $820$ planes; a line has $10$ points, a point lies on $91$ lines, a plane has $91$ points and $91$ lines, and a point lies on $91$ planes.
+
+\begin{lemma}[Standard equations]\label{lem:std}
+Let $K$ be a $k$-set of type $(m,n)$ with respect to lines in $\PG(3,9)$, and let $A$ and $B$ be the numbers of $m$-lines and $n$-lines. Then
+\begin{equation}\label{eq:std}
+A+B=7462,\qquad mA+nB=91k,\qquad m(m-1)A+n(n-1)B=k(k-1).
+\end{equation}
+The number of $n$-lines through a point $P$ is $t_{\mathrm{in}}=\frac{k-1-91(m-1)}{n-m}$ if $P\in K$ and $t_{\mathrm{out}}=\frac{k-91m}{n-m}$ if $P\notin K$; both are integers in $[0,91]$.
+\end{lemma}
+\begin{proof}
+Count incidences, pairs of points of $K$ on lines, and the points of $K\setminus\{P\}$ on the $91$ lines through $P$.
+\end{proof}
+
+\begin{lemma}[Plane sections]\label{lem:planesec}
+Let $K$ be as in Lemma~\ref{lem:std}. For every plane $\pi$, either all lines of $\pi$ meet $K$ in the same number $c\in\{0,10\}$, or $K\cap\pi$ is a set of type $(m,n)$ in $\pi\cong\PG(2,9)$. In the second case $(n-m)\mid 9$ and $x=|K\cap\pi|$ is a root of
+\begin{equation}\label{eq:planar}
+x^2-x\bigl(n+m+9(n+m-1)\bigr)+91mn=0 .
+\end{equation}
+At least one plane is of the second kind.
+\end{lemma}
+\begin{proof}
+If all lines of $\pi$ meet $K$ in $c$ points then $91c=10|K\cap\pi|$, so $10\mid c$. Otherwise write $x=|K\cap\pi|$; counting through a point of $K\cap\pi$ gives $x=1+10(m-1)+r(n-m)$ and through a point of $\pi\setminus K$ gives $x=10m+r'(n-m)$, so $9\equiv0\pmod{n-m}$; \eqref{eq:planar} is the planar analogue of \eqref{eq:std} (Tallini Scafati~\cite{TS66}). If every plane were of the first kind, a plane contained in $K$ and a plane disjoint from $K$ would meet in a line; so $K$ would be empty or everything.
+\end{proof}
+
+\begin{proposition}\label{prop:params}
+Let $K$ be a non-trivial set of type $(m,n)$ with respect to lines in $\PG(3,9)$. Then $(m,n,|K|)$ is one of $(2,5,260)$, $(2,5,287)$, $(5,8,560)$, $(5,8,533)$, the last two being the complements of the first two. In the $(2,5)$ case every plane meets $K$ in a set of type $(2,5)$ of size $26$ or $35$. The remaining invariants are listed in Table~\ref{tab:inv}.
+\end{proposition}
+\begin{proof}
+Enumerate $0\le m<n\le 10$ and $1\le k\le 819$ satisfying \eqref{eq:std} with $A,B>0$ integral and $t_{\mathrm{in}},t_{\mathrm{out}}$ integral in $[0,91]$. This finite check leaves the trivial types $(0,1),(1,10),(0,9),(9,10)$; the types $(0,2),(0,5),(0,6),(4,10),(5,10),(8,10)$, excluded by $(n-m)\mid 9$; type $(0,3)$ with $k=183$ and its complement $(7,10)$ with $k=637$; and the four cases of the statement. For type $(0,3)$, Lemma~\ref{lem:planesec} gives a plane meeting $K$ in a set of type $(0,3)$ of size $21$, a maximal arc of degree $3$ in $\PG(2,9)$, which does not exist (Cossu~\cite{Co61}; Ball, Blokhuis and Mazzocca~\cite{BBM97}). For type $(2,5)$, \eqref{eq:planar} reads $x^2-61x+910=0$, with roots $26$ and $35$, and a plane of the first kind would need $c\in\{2,5\}\cap\{0,10\}=\emptyset$.
+\end{proof}
+
+From now on $K$ is a set of type $(2,5)$. A line is a \emph{$k$-line} if it meets $K$ in $k$ points, a plane is a \emph{$k$-plane} if it meets $K$ in $k$ points, and $n_P$ is the number of $5$-lines through a point $P$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcc}
+\toprule
+& $|K|=260$ & $|K|=287$\\
+\midrule
+$5$-lines / $2$-lines & $2912$ / $4550$ & $3731$ / $3731$\\
+$n_P$ for $P\in K$ / $P\notin K$ & $56$ / $26$ & $65$ / $35$\\
+$35$-planes through $P\in K$ / $P\notin K$ & $35$ / $26$ & $65$ / $56$\\
+$35$-planes in total & $260$ & $533$\\
+$5$-lines in a $26$-plane / $35$-plane & $26$ / $56$ & $26$ / $56$\\
+two-weight code $[n,4]_9$, weights & $[260,4]_9$, $\{225,234\}$ & $[287,4]_9$, $\{252,261\}$\\
+strongly regular graph & $(6561,2080,679,650)$ & $(6561,2296,787,812)$\\
+Cameron--Liebler parameter $x$ & $32$ & $41$\\
+\bottomrule
+\end{tabular}
+\caption{Invariants of a hypothetical set $K$ of type $(2,5)$ in $\PG(3,9)$.}\label{tab:inv}
+\end{table}
+
+\begin{corollary}\label{cor:code}
+A set $K$ of type $(2,5)$ with respect to lines in $\PG(3,9)$ is a two-intersection set with respect to planes, with intersection numbers $26$ and $35$; equivalently a projective two-weight code with the parameters of Table~\ref{tab:inv}. The Cayley graph on $\F_9^4$ with connection set $\{\lambda v:\langle v\rangle\in K,\ \lambda\in\F_9^*\}$ is strongly regular with eigenvalues $9h-|K|$, $h\in\{26,35\}$.
+\end{corollary}
+\begin{proof}
+The character sum over the connection set at $u\neq0$ is $\sum_{\langle v\rangle\in K}(9[u\cdot v=0]-1)=9|K\cap u^\perp|-|K|$; see Calderbank and Kantor~\cite{CK86}.
+\end{proof}
+
+\begin{lemma}[Cameron--Liebler class]\label{lem:CL}
+The set $\mathcal L$ of $5$-lines is a Cameron--Liebler line class with parameter $32$ if $|K|=260$ and $41$ if $|K|=287$, and its point characters $|\mathrm{star}(P)\cap\mathcal L|=n_P$ take only two values.
+\end{lemma}
+\begin{proof}
+$\chi_{\mathcal L}(\ell)=\frac13(|K\cap\ell|-2)=\sum_{P\in\ell}\frac13(\chi_K(P)-\frac15)$, so $\chi_{\mathcal L}$ lies in the row space of the point--line incidence matrix, which characterises Cameron--Liebler line classes~\cite{Pe91}.
+\end{proof}
+The modular equality of Gavrilyuk and Metsch~\cite{GaMe14}, $\binom x2+n(n-x)\equiv0\pmod{q+1}$ for every point character $n$, holds for $(x;n)=(32;26,56)$ and $(41;35,65)$, so it does not exclude either case.
+
+\begin{lemma}[Duality]\label{lem:dual}
+If $|K|=260$, the $35$-planes form a set of type $(2,5)$ of size $260$ in the dual space, and a line is a $5$-line of $K$ if and only if it lies in five $35$-planes. If $|K|=287$, the $26$-planes form a set of type $(2,5)$ of size $287$ in the dual space, and a line is a $5$-line of $K$ if and only if it lies in two $26$-planes.
+\end{lemma}
+\begin{proof}
+For a line $\ell$, $\sum_{\pi\supset\ell}|K\cap\pi|=|K|+9|K\cap\ell|$. If $a$ of the ten planes through $\ell$ are $35$-planes, then $260+9a=|K|+9|K\cap\ell|$, so $a=|K\cap\ell|$ if $|K|=260$ and $a=3+|K\cap\ell|$ if $|K|=287$.
+\end{proof}
+
+\begin{lemma}[mod $3$]\label{lem:mod3}
+Every line meets $K$ in $2\pmod 3$ points. Hence $\chi_K+\mathbf 1$ is a word of full weight in the kernel of the transposed point--line incidence matrix of $\PG(3,9)$ over $\F_3$, a code of dimension $820-590=230$.
+\end{lemma}
+The $3$-rank $590$ was computed directly; for $\PG(2,9)$ the same computation gives $37$, in agreement with Hamada's formula.
+
+\section{The plane sections}\label{sec:planar}
+
+\begin{theorem}\label{thm:planar}
+Theorem~A holds. The ten classes, with the number of non-trivial stabiliser elements of each order and number of fixed points, are listed in Table~\ref{tab:planar}.
+\end{theorem}
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{ccl}
+\toprule
+class & $|\Stab|$ & non-trivial elements (order, fixed points): number\\
+\midrule
+$26_0$ & $26$ & $(2,13){:}1$, $(13,0){:}12$, $(26,0){:}12$\\
+$26_1$ & $16$ & $(2,11){:}5$, $(2,13){:}4$, $(4,3){:}2$, $(8,1){:}4$\\
+$26_2$ & $80$ & $(2,11){:}11$, $(4,3){:}10$, $(4,5){:}40$, $(4,11){:}2$, $(5,1){:}4$, $(10,1){:}4$, $(20,1){:}8$\\
+$35_0$ & $2$ & $(2,11){:}1$\\
+$35_1$ & $16$ & $(2,11){:}5$, $(4,3){:}2$, $(4,5){:}4$, $(8,1){:}4$\\
+$35_2$ & $16$ & $(2,11){:}1$, $(4,3){:}2$, $(8,3){:}4$, $(16,1){:}8$\\
+$35_3$ & $40$ & $(2,11){:}11$, $(4,5){:}20$, $(5,1){:}4$, $(10,1){:}4$\\
+$35_4$ & $32$ & $(2,11){:}5$, $(2,13){:}6$, $(4,3){:}6$, $(4,5){:}6$, $(8,1){:}4$, $(8,3){:}4$\\
+$35_5$ & $32$ & same numbers as $35_4$\\
+$35_6$ & $64$ & $(2,11){:}11$, $(4,3){:}10$, $(4,5){:}16$, $(4,11){:}2$, $(8,3){:}8$, $(16,1){:}16$\\
+\bottomrule
+\end{tabular}
+\caption{The sets of type $(2,5)$ in $\PG(2,9)$. Involutions with $11$ fixed points are homologies, those with $13$ are Baer involutions. The two orbits of the element of order $13$ in $26_0$ are Baer subplanes. Coordinates are in the supplement.}\label{tab:planar}
+\end{table}
+
+\begin{proof}[Method]
+Every set $S$ of type $(2,5)$ in $\PG(2,9)$ has a $5$-line, and $\mathrm{A\Gamma L}(2,9)$ is transitive on affine points. So we may assume that the line $\ell_0:x_0=0$ is a $5$-line, that $S\cap\ell_0=T$ is one of the two representatives of the $\PGaL(2,9)$-orbits on $5$-subsets of $\ell_0$ (of lengths $180$ and $72$), and that $O=(1,0,0)\in S$.
+We encode ``every line meets $S$ in $2$ or $5$ points'' together with the redundant dual conditions (a point lies on $5$, resp.\ $2$, $5$-lines if it is in, resp.\ outside, a $26$-set, and on $8$, resp.\ $5$, for a $35$-set) with totalizers, and solve with CaDiCaL.
+Whenever a solution is found we compute \emph{all} its images under $\PGaL(3,9)$ in the normal form: for every $5$-line $\ell$ of the right type and every $O'\in S\setminus\ell$, all collineations mapping $(\ell,S\cap\ell,O')$ to $(\ell_0,T,O)$; they form cosets of the stabiliser of $(\ell_0,T,O)$, of order $11520/|\PGaL(2,9):\Stab(T)|$. Each image is excluded by a blocking clause. So every satisfiable call returns a new isomorphism class, and the final unsatisfiable call certifies that the list is complete.
+For $|S|=35$ we split further by the two $2$-lines through $O$ (each point of a $35$-set lies on exactly two $2$-lines), whose directions form a $2$-subset of $\ell_0$ taken up to $\Stab(T)$; when one of these directions is not in $T$, the second point of $S$ on that $2$-line is fixed by a homothety with centre $O$, and all classes already known are blocked from the start.
+Isomorphism classes and stabilisers are computed with nauty on the coloured point--line incidence graph, whose automorphism group is $\PGaL(3,9)$. The totals follow from the orbit--stabiliser theorem.
+\end{proof}
+
+\begin{remark}[Validation]\label{rem:val}
+For $|S|=26$ we also enumerated the normal-form solutions by plain SAT enumeration, without any symmetry reduction: there are $2940$ for the first and $2562$ for the second type of $T$, exactly the numbers of normal-form images of the three classes. Proposition~\ref{prop:invariant} below gives four further independent checks.
+\end{remark}
+
+For an involution $h$ of $\PG(2,9)$ let $\mathrm{Fix}_{25}(h)$ be the set of sets of type $(2,5)$ invariant under $h$, and let $C(h)$ be the centraliser of $h$ in $\PGaL(3,9)$. All involutory homologies are conjugate, and so are all Baer involutions; $|C(h)|=11520$ for a homology and $11232$ for a Baer involution.
+
+\begin{proposition}[Invariant plane sections]\label{prop:invariant}
+\begin{enumerate}
+\item There are $24012$ sets of type $(2,5)$ invariant under the homology $\mathrm{diag}(-1,1,1)$. They form $19$ orbits under $C(h)$: of size $26$, three with the centre outside the set and $2$ axis points, two with the centre in the set and $5$ axis points; of size $35$, seven with the centre outside and $5$ axis points, and seven with the centre inside and $2$ axis points.
+\item There are $7452$ sets of type $(2,5)$ invariant under $x\mapsto x^3$. They form $6$ orbits under $C(h)$, with (size, number of points in $\PG(2,3)$) equal to $(26,0)$, $(26,6)$, $(35,1)$, $(35,3)$, $(35,7)$, $(35,9)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Computation~A obtained all four numbers and the orbit data by direct enumeration of invariant sets (Section~\ref{sec:compA}). From Theorem~A: the number of pairs $(S,h)$ with $S$ a set of type $(2,5)$ and $h$ a homology fixing $S$ is $\sum_S |\PGaL(3,9)|\,h(S)/|\Stab(S)|$, summed over the classes, where $h(S)$ is the number of homologies in $\Stab(S)$; dividing by the number $91\cdot81=7371$ of involutory homologies gives $11520\sum_S h(S)/|\Stab(S)|=24012$. For Baer involutions, of which there are $7560$, the same count gives $11232(\frac1{26}+\frac4{16}+\frac6{32}+\frac6{32})=7452$. The $C(h)$-orbits on $\mathrm{Fix}_{25}(h)$ correspond to pairs (class $S$, $\Stab(S)$-conjugacy class of homologies, resp.\ Baer involutions, in $\Stab(S)$), and counting these conjugacy classes in the stabilisers gives $19$ and $6$ with the stated data.
+\end{proof}
+
+\begin{corollary}
+No set of type $(2,5)$ in $\PG(2,9)$ has a collineation of order $3$, $7$ or $13$ other than the class $26_0$ for $13$; collineations of order $5$ occur only in $26_2$ and $35_3$, where they fix exactly one point.
+\end{corollary}
+
+\section{General odd square order}\label{sec:general}
+
+In this section $q=s^2$ with $s$ odd, $p$ is the characteristic, and $K$ is a non-trivial set of type $(m,n)$ with respect to lines in $\PG(3,q)$, with $m=\frac12(s-1)^2$ and $n=m+s=\frac12(q+1)$ (by~\cite{TS72}, up to complementation; note that $m$ is even and $n$ is odd).
+
+\begin{lemma}\label{lem:closed}
+\begin{enumerate}
+\item $|K|$ is $K_+=\frac12(q^2+1)(q-s+1)$ or $K_-=\frac12(s-1)^2(q+1)(q+s+1)$; these are the values $\frac12\bigl(1+(q^2+q+1)(q-s)\pm s^3\bigr)$ of~\cite{TS72}.
+\item Every plane meets $K$ in $m(q+s+1)$ or $n(q-s+1)$ points.
+\item The $n$-lines form a Cameron--Liebler line class with parameter $\frac12(q^2+1)$ if $|K|=K_+$ and $\frac12(q-1)^2$ if $|K|=K_-$. The number of $n$-lines through a point is $\frac12(q+1)(q+s+1)$ or $\frac12(q+1)(q-s+1)$ (for $P\in K$, $P\notin K$) if $|K|=K_+$, and $\frac12(s+1)^2(q-s+1)$ or $\frac12(s-1)^2(q+s+1)$ if $|K|=K_-$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Substitute in the standard equations of Lemma~\ref{lem:std} and in the planar equation~\eqref{eq:planar}, written for general $q$; the identities are polynomial in $s$ and were checked symbolically and in Lean (\texttt{Kp2\_eq}, \texttt{Km2\_eq}, \texttt{standard\_eq}, \texttt{planar\_sizes}). Part (3) follows as in Lemma~\ref{lem:CL}.
+\end{proof}
+For $q=9$ these are $287$, $260$; $26$, $35$; and the parameters $41$, $32$. For $q=25$ they are $6573$, $6448$; $248$, $273$; and $313$, $288$.
+
+\begin{remark}[The smaller plane sections exist]\label{rem:baer}
+The subgroup of order $q+s+1$ of a Singer cycle of $\PG(2,q)$ has $q-s+1$ orbits, which are Baer subplanes partitioning the plane, and every line is a Baer subline of exactly one of them. So a union of $k$ of them is a set of type $(k,k+s)$ of size $k(q+s+1)$; with $k=m$ this is a planar set of type $(m,m+s)$ of the smaller size $m(q+s+1)$. For $q=9$ this is the class $26_0$. For $q=25$, a computation shows that the $\binom{21}{8}=203490$ unions of eight orbits are exactly the sets of type $(8,13)$ and size $248$ invariant under the subgroup of order $31$.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~C]
+The sizes are Lemma~\ref{lem:closed}.
+(1) Let $g$ have order $p$; as in Proposition~\ref{prop:three}, lift it to $I+N$ with $N\neq0$ nilpotent and choose $v$ with $Nv\neq0=N^2v$. The line $\langle v,Nv\rangle$ is invariant with the single fixed point $\langle Nv\rangle$, so by Lemma~\ref{lem:inv} it meets $K$ in $0$ or $1$ points mod $p$. But $2m=(s-1)^2\equiv1\pmod p$ and $n\equiv m$, so $m,n\equiv\frac12\not\equiv0,1\pmod p$ (Lean: \texttt{char\_p}).
+(2) Let $g$ have prime order $r\mid q+1$, fix every line of a Desarguesian spread and fix no point. Every spread line meets $K$ in a multiple of $r$ points. If $r=2$, every spread line is an $m$-line, since $m$ is even and $n$ is odd; so $|K|=(q^2+1)m$. If $r$ is odd, then $r\mid n=\frac12(q+1)$ and $r\nmid m$ (otherwise $r$ divides $n-m=s$ and $s^2+1$), so $|K|=(q^2+1)n$. But
+\[
+2(q^2+1)m=2K_+-s(q^2+1)=2K_--s(q-1)^2,\qquad 2(q^2+1)n=2K_++s(q^2+1)=2K_-+s(q+1)^2,
+\]
+so neither is a possible size (Lean: \texttt{spread\_odd}, \texttt{spread\_contradiction}). A fixed-point-free involution of $\PGL(4,q)$ lifts to $A$ with $A^2=\lambda I$, $\lambda$ a non-square, so it is multiplication by a scalar of $\F_{q^2}\setminus\F_q$ on $\F_q^4=\F_{q^2}^2$ and fixes every line of the Desarguesian spread.
+(3) Let $g$ have odd prime order $r\mid q^2+1$. Since $\gcd(q^2+1,q^2-1)=2$, the order of $q$ modulo $r$ is $4$, so $g$ acts irreducibly on $\F_q^4$ and has no fixed points; hence $r\mid|K|$. Now $r$ divides $2K_+=(q^2+1)(q-s+1)$ but none of the factors of $2K_-=(s-1)^2(q+1)(q+s+1)$, because $s^4+1=(s-1)\,c_1+2=(s^2+1)(s^2-1)+2=(s^2+s+1)(s^2-s)+(s+1)$ for an integer $c_1$, and $s^2+s+1=s(s+1)+1$ (Lean: \texttt{singer}).
+\end{proof}
+
+\section{Further restrictions for general odd square order}\label{sec:general2}
+
+We keep the notation of Section~\ref{sec:general}: $q=s^2$, $s$ odd, $K$ of type $(m,n)$ with $m=\frac12(s-1)^2$, $n=m+s$, $|K|\in\{K_+,K_-\}$, and $h_m=m(q+s+1)$, $h_n=n(q-s+1)$ are the two plane-section sizes. Recall $K_+-K_-=s^3$ and $h_n-h_m=q$.
+
+\begin{theoremD}\label{thm:D}
+Let $g$ be a collineation of prime order $r$ fixing $K$.
+\begin{enumerate}
+\item \emph{(Singer type on a plane.)} Suppose $g$ fixes a point $P_0$ and a plane $\pi_0\not\ni P_0$ and acts on $\pi_0$ without fixed points, so $r\mid q^2+q+1=(s^2+s+1)(s^2-s+1)$. If $r\mid s^2+s+1$, then $|K\cap\pi_0|=h_m$, and $P_0\in K$ if and only if $|K|=K_+$. If $r\mid s^2-s+1$, then $|K\cap\pi_0|=h_n$, and $P_0\in K$ if and only if $|K|=K_-$.
+\item \emph{(The Baer subplane case.)} If moreover $r=s^2+s+1$, then $K\cap\pi_0$ is the union of $m$ of the $s^2-s+1$ Baer subplanes that are the $\langle g\rangle$-orbits on $\pi_0$; all lines through $P_0$ whose feet lie in the same Baer subplane $B_j$ meet $K$ in the same number $\lambda_j\in\{m,n\}$; and exactly $m+s\,[P_0\in K]$ of the $\lambda_j$ equal $n$.
+\item \emph{(Homologies.)} Suppose $g$ is a homology with centre $C$ and axis $\alpha$, of odd order $r\mid q-1$. If $r\mid s-1$ then $C\notin K$, and if $r\mid s+1$ then $C\in K$; in both cases a line $CQ$, $Q\in\alpha$, is an $n$-line if and only if $[Q\in K]\ne[C\in K]$.
+\item \emph{(Baer involutions, $s\ge5$.)} Suppose $g$ is a Baer involution with fixed subgeometry $B\cong\PG(3,s)$, and let $X=K\cap B$, $b=|X|$. A line of $B$ meeting $X$ in $c$ points is an $m$-line if $c$ is even and an $n$-line if $c$ is odd, and every value of $c$ can occur. Let $N_{\rm odd}$ be the number of lines of $B$ meeting $X$ in an odd number of points, and for a plane $\pi$ of $B$ let $N_{\rm odd}(\pi)$ be the number of lines of $\pi$ with this property and $x_\pi=|X\cap\pi|$. Then
+\[
+|K|=K_-+s\,N_{\rm odd}-s(s+1)\,b,\qquad |K\cap\bar\pi|=h_m+s\bigl(N_{\rm odd}(\pi)-x_\pi\bigr),
+\]
+where $\bar\pi$ is the extension of $\pi$. Hence $N_{\rm odd}=(s+1)b$ if $|K|=K_-$ and $N_{\rm odd}=(s+1)b+s^2$ if $|K|=K_+$, and $N_{\rm odd}(\pi)-x_\pi\in\{0,s\}$ for every plane $\pi$ of $B$.
+\end{enumerate}
+\end{theoremD}
+
+\begin{proof}
+(1) The points of $\PG(3,q)$ other than $P_0$ and those of $\pi_0$ lie in orbits of length $r$, so by Lemma~\ref{lem:inv}, $|K\cap\pi_0|\equiv0$ and $|K|\equiv[P_0\in K]\pmod r$. If $r\mid s^2+s+1=q+s+1$, then $r\nmid h_n$: indeed $\gcd(s^2+s+1,s^2-s+1)=1$, and $r\mid n$ would give $r\mid s^2+1$ and hence $r\mid s$; so $|K\cap\pi_0|=h_m$; and with $q\equiv-s-1$, $s^2+s\equiv-1\pmod r$ one finds $2K_+=(q^2+1)(q-s+1)\equiv(s+1)(-2s)\equiv2$ and $K_-\equiv0$. If $r\mid s^2-s+1=q-s+1$, then $r\nmid h_m$ (as $r\mid s-1$ would give $r\mid 1$), so $|K\cap\pi_0|=h_n$; now $q\equiv s-1$, $s^2-s\equiv-1$ and $s^3\equiv-1\pmod r$ give $K_+\equiv0$ and $K_-\equiv\frac12(s-1)^2\cdot s\cdot2s\equiv(s-1)^3\equiv1$.
+
+(2) The $\langle g\rangle$-orbits on $\pi_0$ are the Baer subplanes of Remark~\ref{rem:baer}, so $K\cap\pi_0$ is a union of $h_m/r=m$ of them, and the line orbits through $P_0$ correspond to these subplanes. A plane $\sigma$ through $P_0$ meets $\pi_0$ in a line that is a Baer subline of one subplane $B_{j_0}$, meeting it in $s+1$ points and each of the other $s^2-s$ subplanes in one point; summing over the $q+1$ lines through $P_0$ in $\sigma$,
+\[
+|K\cap\sigma|=s\lambda_{j_0}+\Lambda-q[P_0\in K],\qquad\Lambda=\sum_j\lambda_j .
+\]
+Since every subplane has Baer sublines, every $j$ occurs as $j_0$. If all $\lambda_j$ were equal, every plane through $P_0$ would have the same size $s\lambda+(s^2-s+1)\lambda-q[P_0\in K]$, which is neither $h_m$ nor $h_n$; so both values occur, and as $s(n-m)=q=h_n-h_m$ we get $\Lambda-q[P_0\in K]=h_m-sm=m(q+1)$. With $\Lambda=(s^2-s+1)m+s\,\#\{j:\lambda_j=n\}$ this gives the count.
+
+(3) The line $CQ$ is invariant with fixed points $C$ and $Q$ and the other $q-1$ points in orbits of length $r$, so $|K\cap CQ|\equiv[C\in K]+[Q\in K]\pmod r$. If $r\mid s-1$ then $m\equiv0$ and $n\equiv1\pmod r$; if $C\in K$, a point $Q\in K\cap\alpha$ (which exists, $K\cap\alpha$ being a plane section) gives $|K\cap CQ|\equiv2$, impossible as $r\ge3$. If $r\mid s+1$ then $m\equiv2$ and $n\equiv1$; if $C\notin K$, a point $Q\in\alpha\setminus K$ gives $|K\cap CQ|\equiv0$, impossible. The last statement is then read off from the residues.
+
+(4) As in Lemma~\ref{lem:baer}: a $g$-invariant line is an extended line of $B$; it carries $(q-s)/2$ conjugate pairs outside $B$, and if it meets $X$ in $c$ points and $K$ in $j$ pairs then $c+2j\in\{m,n\}$; as $m$ is even and $n$ odd the parity of $c$ decides, and $c\le s+1\le m$ for $s\ge5$, so no value of $c$ is excluded. Every point outside $B$ lies on exactly one extended line, so with $n_c$ lines of $B$ meeting $X$ in $c$ points,
+\[
+|K|=b+\sum_c\bigl(v(c)-c\bigr)n_c,\qquad v(c)=m\ (c\text{ even}),\ n\ (c\text{ odd}),
+\]
+and $\sum_cn_c=(s^2+1)(s^2+s+1)$, $\sum_c c\,n_c=(s^2+s+1)b$; since $K_-=m(s^2+1)(s^2+s+1)$ this is the first formula. The planar formula is the same computation in $\PG(2,s)$, using $h_m=m(s^2+s+1)$. Equating with $K_\pm$ and with $h_m,h_n$, and using $K_+-K_-=s^3$, $h_n-h_m=s^2$, gives the rest.
+\end{proof}
+
+\begin{remark}
+For $s=3$ part (4) is Lemma~\ref{lem:baer} (there $m=2<s+1$, which forbids $c=4$). For $s=5$ the conditions of (4) are met, for instance, by the elliptic quadric $X$ of $B$ ($b=26$, every plane section a conic or a point) with $|K|=K_-$, and by $X$ a single point with $|K|=K_+$; so unlike $s=3$ they do not reduce the Baer case to a few configurations.
+\end{remark}
+
+\section{Collineations of prime order for $q=9$}\label{sec:prime}
+
+$|\PGL(4,9)|=9^6(9^2-1)(9^3-1)(9^4-1)=2^{12}\cdot3^{12}\cdot5^2\cdot7\cdot13\cdot41$ and $[\PGaL(4,9):\PGL(4,9)]=2$. Hence a collineation of prime order has order $p\in\{2,3,5,7,13,41\}$, and for odd $p$ it lies in $\PGL(4,9)$.
+
+\begin{lemma}\label{lem:inv}
+Let $g$ be a collineation of prime order $p$ fixing $K$ and $U$ a $g$-invariant set of points. Then $|U\cap K|\equiv|U\cap K\cap\mathrm{Fix}(g)|\pmod p$.
+\end{lemma}
+\begin{proof}
+$(U\cap K)\setminus\mathrm{Fix}(g)$ is a union of $\langle g\rangle$-orbits of length $p$.
+\end{proof}
+
+\begin{proposition}\label{prop:classes}
+Up to conjugacy in $\PGaL(4,9)$ the subgroups of prime order are generated by the elements in Table~\ref{tab:classes}. Here $C_d$ is a matrix of multiplicative order $d$ with irreducible characteristic polynomial, $Q_1$, $Q_2$ are $2\times2$ blocks with eigenvalues $\{\omega,\omega^4\}$ and $\{\omega^2,\omega^3\}$ for a primitive fifth root of unity $\omega\in\F_{81}$, and $\sigma:x\mapsto x^3$.
+\end{proposition}
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{llrrrr}
+\toprule
+label & generator & fixed points & fixed lines & point orbits & line orbits\\
+\midrule
+41 & $C_{41}$ (Singer type) & 0 & 0 & 20 & 182\\
+13 & $C_{13}\oplus1$ & 1 & 0 & 64 & 574\\
+7 & $C_7\oplus1$ & 1 & 0 & 118 & 1066\\
+5a & $Q_1\oplus Q_1$ & 0 & 82 & 164 & 1558\\
+5b & $Q_1\oplus Q_2$ & 0 & 2 & 164 & 1494\\
+5c & $Q_1\oplus I_2$ & 10 & 2 & 172 & 1494\\
+3 & $I+N$, types $(2,1,1),(2,2),(3,1)$ & 91/10/10 & & 334/280/280 & \\
+2a & $\mathrm{diag}(-1,1,1,1)$ (homology) & 92 & 182 & 456 & 3822\\
+2b & $\mathrm{diag}(-1,-1,1,1)$ (biaxial) & 20 & 102 & 420 & 3782\\
+2c & $J\oplus J$, $J^2=\lambda I$, $\lambda$ a non-square & 0 & 82 & 410 & 3772\\
+2d & $\sigma$ (Baer involution) & 40 & 130 & 430 & 3796\\
+\bottomrule
+\end{tabular}
+\caption{Subgroups of prime order of $\PGaL(4,9)$ up to conjugacy.}\label{tab:classes}
+\end{table}
+
+\begin{proof}
+For $p\notin\{2,3\}$ lift $g$ to $A\in\GL(4,9)$ with $A^p=\lambda I$; as $x\mapsto x^p$ is a bijection of $\F_9^*$ we may take $A^p=I$. Then $A$ is semisimple and determined up to conjugacy by its characteristic polynomial, a product of factors $x-1$ and of irreducible factors of $x^p-1$, of degree $\mathrm{ord}_p(9)=4,3,3,2$ for $p=41,13,7,5$. For $p=41$ this is one quartic; for $p=7,13$ a cubic times $x-1$, and the cubics are permuted transitively by $A\mapsto A^j$ (equivalently, $41,13,7$ divide $|\PGL(4,9)|$ exactly once, so these subgroups are Sylow subgroups). For $p=5$ the possibilities $Q_1^2$, $Q_1Q_2$ and $Q_1(x-1)^2$ give 5a, 5b, 5c ($A\mapsto A^2$ swaps $Q_1$ and $Q_2$).
+For $p=3$, cubing is bijective on $\F_9^*$, so $A^3=I$ and $N=A-I$ satisfies $N^3=0$; the three Jordan types remain, and $A$, $A^2$ have the same type.
+For $p=2$ and $g\in\PGL(4,9)$, lift to $A$ with $A^2=\lambda I$. If $\lambda$ is a square we may take $A^2=I$, which gives 2a and 2b. Otherwise $A$ has eigenvalues $\pm\sqrt\lambda\notin\F_9$ and $\F_9[A]\cong\F_{81}$ makes $\F_9^4$ a $2$-dimensional $\F_{81}$-space; this class is unique. If $g\notin\PGL(4,9)$ then $g:x\mapsto Ax^\sigma$ with $AA^\sigma=\lambda I$, $\lambda\in\F_3^*$, and after rescaling by an element of norm $\lambda^{-1}$, $AA^\sigma=I$. By Hilbert's Theorem~90 for $\GL_4$, $A=B^{-1}B^\sigma$, so $g$ is conjugate to $\sigma$.
+\end{proof}
+
+\begin{proposition}[Order $3$]\label{prop:three}
+No collineation of order $3$ fixes $K$.
+\end{proposition}
+\begin{proof}
+Lift to $A=I+N$ as above. Choose $v$ with $Nv\neq0$ and $N^2v=0$ (any $v\notin\ker N$ if $N^2=0$, otherwise $v=Nu$ with $N^2u\neq0$). The line $\ell=\langle v,Nv\rangle$ is invariant, $A$ maps $v+cNv$ to $v+(c+1)Nv$, and $\langle Nv\rangle$ is its only fixed point. By Lemma~\ref{lem:inv}, $|\ell\cap K|\equiv0$ or $1\pmod3$; but $2\equiv5\equiv2\pmod 3$.
+\end{proof}
+
+\begin{remark}
+The argument works for any set of type $(m,m+\sqrt q)$ in $\PG(r,q)$, $r\ge3$, $q=p^{2e}$ odd: by~\cite{TS72}, $m\equiv(\sqrt q-1)^2/2\equiv 1/2\pmod p$ (also for the complement), and $1/2\not\equiv0,1\pmod p$. So no element of order $p$ of $\PGL(r+1,q)$ fixes such a set.
+\end{remark}
+
+\begin{proposition}[Spread-type elements]\label{prop:spread}
+Neither an involution of type 2c nor an element of type 5a fixes $K$. (This is Theorem~C(2) for $q=9$.)
+\end{proposition}
+\begin{proof}
+Both act as multiplication by a scalar of $\F_{81}\setminus\F_9$ on $\F_9^4=\F_{81}^2$, so they fix each of the $82$ lines of the Desarguesian spread of $1$-dimensional $\F_{81}$-subspaces, and have no fixed points. By Lemma~\ref{lem:inv} every spread line meets $K$ in a multiple of $p$: $2$ points for $p=2$, $5$ for $p=5$. As the spread partitions the points, $|K|=164$ or $410$.
+\end{proof}
+
+\begin{lemma}[Orders $41$, $13$, $7$]\label{lem:41137}
+Let $g$ fix $K$. If $g$ has order $41$ then $|K|=287$. If $g=C_{13}\oplus1$, with fixed point $P_0$ and invariant plane $\pi_0$, then $K\cap\pi_0$ is a $26$-set with a fixed-point-free collineation of order $13$, and $P_0\in K$ if and only if $|K|=287$. If $g=C_7\oplus1$ then $K\cap\pi_0$ is a $35$-set with a fixed-point-free collineation of order $7$.
+\end{lemma}
+\begin{proof}
+Lemma~\ref{lem:inv} with $U$ the whole space and $U=\pi_0$: $260\equiv14$, $287\equiv0\pmod{41}$; $26\equiv0$, $35\not\equiv0$, $260\equiv0$, $287\equiv1\pmod{13}$; $35\equiv0$, $26\not\equiv0\pmod 7$.
+\end{proof}
+
+\begin{corollary}\label{cor:seven}
+No collineation of order $7$ fixes $K$.
+\end{corollary}
+\begin{proof}
+By Theorem~A (Table~\ref{tab:planar}) no $35$-set of type $(2,5)$ has a collineation of order $7$. Independently, a direct check of the $2^{13}$ unions of orbits of $C_7$ on $\pi_0$ finds no set of type $(2,5)$ of size $35$.
+\end{proof}
+
+\begin{lemma}[Order $5$]\label{lem:five}
+If $g=Q_1\oplus I_2$ (5c) fixes $K$, with fixed line $\ell$ and invariant line $m$ without fixed points, then $m$ is a $5$-line, the ten planes $\langle m,P\rangle$, $P\in\ell$, are invariant with the single fixed point $P$, and $\langle m,P\rangle$ is a $26$-plane if $P\in K$ and a $35$-plane otherwise. If $g=Q_1\oplus Q_2$ (5b) fixes $K$, with invariant lines $W_1,W_2$, then $W_1$ and $W_2$ are $5$-lines and $|K|=260$.
+\end{lemma}
+\begin{proof}
+The invariant subspaces of 5c are $U\oplus W'$ with $U$ inside the fixed $2$-space and $W'\in\{0,W\}$, $W$ the $Q_1$-block. Apply Lemma~\ref{lem:inv} to $m$ and to $\langle m,P\rangle$ ($26\equiv1$, $35\equiv0\pmod5$). For 5b there are no fixed points, $W_1,W_2$ are invariant, and $5\mid|K|$.
+\end{proof}
+
+\begin{lemma}[Homologies, 2a]\label{lem:hom}
+Let $g$ be an involutory homology with centre $C$ and axis $\alpha$ fixing $K$, and $A=K\cap\alpha$. For $Q\in\alpha$ the line $CQ$ is invariant with fixed points $C,Q$; the other eight points form four $g$-orbits.
+\begin{enumerate}
+\item If $C\in K$: $CQ$ is the $2$-line $\{C,Q\}$ for $Q\in A$, and a $5$-line consisting of $C$ and two orbits for $Q\notin A$; $|K|=365-3|A|$.
+\item If $C\notin K$: $CQ$ consists of $Q$ and two orbits for $Q\in A$ (a $5$-line), and of one orbit for $Q\notin A$ (a $2$-line); $|K|=182+3|A|$.
+\end{enumerate}
+Every line not through $C$ lies in exactly one plane through $C$, and $g$ induces a planar homology on each such plane.
+\end{lemma}
+\begin{proof}
+$|K\cap CQ|\equiv[C\in K]+[Q\in A]\pmod 2$ and $|K\cap CQ|\in\{2,5\}$ fix the number of orbits; the lines $CQ$ partition the points other than $C$.
+\end{proof}
+So $K$ is determined by $A$, by $[C\in K]$ and by the choice of orbits on the $91$ lines $CQ$, and $K$ is of type $(2,5)$ if and only if each of the $91$ planes through $C$ meets $K$ in a set of type $(2,5)$.
+
+\begin{lemma}[Biaxial involutions, 2b]\label{lem:biax}
+Let $g$ fix the skew lines $\ell_1,\ell_2$ pointwise and fix $K$; put $a_i=|K\cap\ell_i|$. For $P\in\ell_1$, $Q\in\ell_2$ the transversal $PQ$ contains, besides $P,Q$, one $g$-orbit of size two if $P,Q\notin K$, two if exactly one of them is in $K$, and none if both are. Hence $|K|=a_1+a_2+4(a_1(10-a_2)+a_2(10-a_1))+2(10-a_1)(10-a_2)$, which is $260,287,260$ for $(a_1,a_2)=(2,2),(2,5),(5,5)$. For $Q\in\ell_2$ the plane $\langle\ell_1,Q\rangle$ is invariant and $g$ induces on it the homology with axis $\ell_1$ and centre $Q$.
+\end{lemma}
+
+\begin{lemma}[Baer involutions, 2d]\label{lem:baer}
+Let $K$ be invariant under a Baer involution with fixed subgeometry $B\cong\PG(3,3)$, $X=K\cap B$ and $b=|X|$. Every point outside $B$ lies on exactly one extended line of $B$, which carries three conjugate pairs outside $B$. No line of $B$ lies in $X$; a line of $B$ with $c$ points of $X$ carries $1,2,0,1$ pairs of $K$ for $c=0,1,2,3$ and is a $2$-line for even $c$ and a $5$-line for odd $c$. With $n_c$ the number of lines of $B$ meeting $X$ in $c$ points and $N_{\mathrm{odd}}=n_1+n_3$,
+\[
+|K|=260+3N_{\mathrm{odd}}-12b=260+30b-3b^2+12n_3 .
+\]
+So $b(b-10)=4n_3$ if $|K|=260$ and $(b-1)(b-9)=4n_3$ if $|K|=287$; in particular $b\in\{0,1\}$ or $b\ge9$. Similarly an extended plane $\pi$ of $B$ meets $K$ in $26+3N_{\mathrm{odd}}(\pi)-3x=26+12x-3x^2+12n_3(\pi)$ points, $x=|X\cap\pi|$.
+\end{lemma}
+\begin{proof}
+A $\sigma$-invariant line is defined over $\F_3$, so it is an extended line of $B$; two such lines meet in a point of $B$; and $40+130\cdot6=820$. If a line of $B$ has $c$ points of $X$ and $j$ pairs of $K$, then $c+2j\in\{2,5\}$ forces $(c,j)\in\{(0,1),(1,2),(2,0),(3,1)\}$. So $|K|=b+2n_0+4n_1+2n_3$; combine with $\sum n_c=130$, $\sum cn_c=13b$, $\sum c(c-1)n_c=b(b-1)$. The planar identity is proved in the same way in $\PG(2,3)$.
+\end{proof}
+
+\begin{proposition}\label{prop:baerT}
+Up to $\PGL(4,3)$ there are exactly nine sets $X\subseteq\PG(3,3)$ that satisfy the conditions of Lemma~\ref{lem:baer} (no line of $B$ in $X$; every plane of $B$ with $x$ even and $N_{\mathrm{odd}}(\pi)=x$, or $x$ odd and $N_{\mathrm{odd}}(\pi)=x+3$; and the global identity): $b\in\{0,10,18,20,26\}$ for $|K|=260$ and $b\in\{1,9,19,27\}$ for $|K|=287$.
+\end{proposition}
+\begin{proof}[Computation]
+``No full line'' and ``at most nine points in a plane'' are inherited by subsets, so all candidates arise from an orderly generation of such subsets of $\PG(3,3)$, with isomorph rejection by nauty. The numbers of classes for $b=0,\dots,27$ are 1, 1, 1, 2, 3, 5, 10, 18, 35, 69, 133, 231, 365, 490, 543, 483, 330, 191, 96, 47, 20, 11, 5, 3, 2, 1, 1, 1, and there are none with $b\ge 28$ (the complement would be a blocking set with fewer than $13$ points).
+\end{proof}
+
+\section{The computations}\label{sec:comp}
+
+Both computations represent $\PG(3,9)$ over $\F_9=\F_3[i]/(i^2+1)$ and use \emph{orbit models}: for a group $H$, an $H$-invariant set is a union of $H$-orbits on points; there is one Boolean variable $x_O$ per point orbit and, for every line orbit with representative $\ell$, the condition $\sum_O|O\cap\ell|\,x_O\in\{2,5\}$. By Proposition~\ref{prop:params} no size constraint is needed. Unit clauses fixing some orbit variables encode the without-loss-of-generality reductions described below. The two computations were written separately and share no code.
+
+\subsection{Computation A}\label{sec:compA}
+Three encodings were used: (E1) a minimal CNF of the line conditions with a layered partial-sum automaton, solved with CaDiCaL~1.5.3; (E2) a CP-SAT model with the plane conditions and all identities of Table~\ref{tab:inv} (OR-Tools 9.15); (E3) an auxiliary-free CNF forbidding every inclusion-minimal subset of weight above $5$ and every subset of weight at most $5$ outside $\{2,5\}$, solved with Glucose~4. (E1) is primary; every class with $p\ge5$ was settled by (E1) and (E3), and for 5b the (E3) run used no without-loss-of-generality assumptions. For the smaller runs CaDiCaL emitted DRAT proofs, checked with drat-trim~\cite{WHH14}.
+For the involutions the centraliser was used to fix points: for 2a a frame of the axis; for 2b two or three points on each fixed line; for 2d the cases $b=0$, $b=1$ and $b\ge2$ with two fixed points of $X$, split by the number $c\in\{2,3\}$ of points of $X$ on the line joining them.
+For 2a and 2d these normalisations were not enough, and the final runs split by invariant plane sections (Proposition~\ref{prop:invariant}, obtained by direct enumeration): for 2a the plane $\langle C,m\rangle$, $m$ a $5$-line of $A$ if $C\in K$ and a $2$-line if $C\notin K$, meets $K$ in a $26$-set from the five classes of that kind, and a second invariant plane through the line $\langle e_0,e_1\rangle$ is fixed modulo the remaining centraliser, giving $27$ subcases for $C\in K$ and $35$ for $C\notin K$; for 2d an extended plane of $B$ through a point of $X$ is fixed to one of the classes with $x>0$, and for $X=\emptyset$ two $B$-planes are fixed, giving $8$ subcases.
+Positive controls: with the group of order $7$, line values $\{1,4,10\}$ and plane values $\{28,37\}$ the solvers find a set of $280$ points with the line distribution $1680/5670/112$ of the Hermitian surface $H(3,9)$; in $\PG(2,9)$ all three encodings find sets of type $(2,5)$ of both sizes; for $p=41$ all $\binom{20}{7}=77520$ unions of seven orbits were checked directly.
+
+\subsection{Computation B}\label{sec:compB}
+The orbit models are decided by CP-SAT (lines $\sum x=2+3b_\ell$, planes $\sum x=26+9c_\pi$) and, independently, by CaDiCaL on a totalizer encoding that also contains the star conditions $\sum_{\ell\ni P}b_\ell=26+9z+30x_P$ ($z=1$ iff $|K|=287$). The reductions are different from Computation~A:
+\begin{itemize}
+\item 41 and 13: the plain orbit models; for 13 also each of the $21$ invariant $26$-sets in $\pi_0$ fixed.
+\item 7: Corollary~\ref{cor:seven}, without a three-dimensional search.
+\item 5c: by Lemma~\ref{lem:five} the ten planes $\langle m,P\rangle$ cover all points and pairwise meet in $m$; their sections are $g$-invariant planar sets containing a fixed $g$-orbit of $m$. Brute force over orbit unions gives $2$ possible sections when $P\in K$ and $4$ when $P\notin K$. Choosing one per plane, subject to the lines skew to $m$, is infeasible for $K\cap\ell$ a $2$-set and for both $\PGL(2,9)$-classes of $5$-sets.
+\item 5b: the plane $\tau=\langle W_1,R\rangle$ with $R\in K\cap W_2$ meets $K$ in a planar $(2,5)$-set with $5$-line $W_1$ through a fixed $g$-orbit and containing $R$. From Theorem~A there are $2562$ such sections of size $26$ and $69120$ of size $35$; modulo the $40$ centraliser elements preserving the configuration, $65$ and $1728$ representatives. Each orbit model with $\tau$ fixed is infeasible.
+\item 2a: by Lemma~\ref{lem:hom}, for each class of $A$ (Theorem~A) and each value of $[C\in K]$, an exact constraint problem with one variable per line $CQ$ (the choice of orbits) and one table constraint per plane through $C$ (the choices giving a $(2,5)$-section); tables of $2$ to $104$ rows. All $20$ problems are infeasible.
+\item 2b: $K\cap\ell_1$ and $K\cap\ell_2$ up to $\PGL(2,9)$ (one class of $2$-sets, two of $5$-sets), and the section of $\langle\ell_1,Q_0\rangle$, $Q_0\in\ell_2\setminus K$, among the homology-invariant sections with the given axis section ($188$, $44$, $106$ of them, enumerated by SAT), modulo $\mathrm{diag}(B,\mu)$ with $B$ fixing $K\cap\ell_1$: $32$ subcases.
+\item 2d: the nine sets $X$ of Proposition~\ref{prop:baerT}. For six of them some extended plane of $B$ has no $\sigma$-invariant $(2,5)$-section with the required fixed part. The other three ($b=0,1,27$) give infeasible constraint problems with one variable per extended line of $B$ (the choice of pairs), all $7462$ line conditions and one table per extended plane of $B$. The tables were recounted for every plane and every $X$ by an independent planar SAT enumeration.
+\end{itemize}
+Positive controls: replacing $\{2,5\}$ by $\{1,4,10\}$ and requiring $280$ points, the orbit models are feasible for 7, 5b, the three classes of order $3$, 2b and 2d (found in $1$--$73$\,s; each solution has line intersections $\{1,4,10\}$), all of which meet $\mathrm{P\Gamma U}(4,3)$, and infeasible for 41, 13, 5a and 5c, which do not. For 2a no solution was found within $300$\,s; but the standard Hermitian surface $x_0^4+x_1^4+x_2^4+x_3^4=0$ is invariant under the representatives of 2a, 2b and 2d, and fixing half of the orbit variables to it gives a feasible model at once.
+
+\subsection{Results}
+Table~\ref{tab:results} lists every class. In every case both computations report infeasibility.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{>{\raggedright}p{0.85cm}>{\raggedright}p{6.0cm}>{\raggedright\arraybackslash}p{5.9cm}}
+\toprule
+class & Computation A & Computation B\\
+\midrule
+41 & (E1) \unsat{} $0.01$\,s$^\dagger$; (E2), (E3) \unsat; all $77520$ unions enumerated & CP-SAT $0.2$\,s; CaDiCaL $<1$\,s\\
+13 & (E1) $1.85$\,s$^\dagger$; (E2) $11.6$, $25.5$\,s; (E3) $0.77$\,s & CP-SAT $12$\,s; CaDiCaL $17$\,s; $21$ fixed sections\\
+7 & (E1) $0.06$\,s$^\dagger$; (E2) for $|K|=260$, $21$\,s; (E3) $0.01$\,s & Corollary~\ref{cor:seven} (planar)\\
+5a & (E1) $23.4$\,s; (E3) $9.6$\,s & Proposition~\ref{prop:spread}\\
+5b & (E1) $1178$\,s; (E3), no WLOG, $921$\,s & $65+1728$ sections, CP-SAT; $8$ re-checked by CaDiCaL\\
+5c & (E1) $33.5$\,s; (E3) $188.8$\,s & plane gluing ($<1$\,s); CaDiCaL $23$--$33$\,s\\
+3 & Proposition~\ref{prop:three}; (E1) sanity runs$^\dagger$ & Proposition~\ref{prop:three}\\
+2a & $27+35$ two-plane subcases, (E1), max $492$\,s & $20$ table problems; each also CaDiCaL ($13$--$640$\,s)\\
+2b & $(2,2)$: $133$\,s; $(2,5)$: $97$\,s; $(5,5)$: $105$\,s & $32$ subcases; CP-SAT $0.1$--$320$\,s; CaDiCaL $13$--$600$\,s\\
+2c & Proposition~\ref{prop:spread} & Proposition~\ref{prop:spread}\\
+2d & plane splits $5+8$ subcases, $11$ with DRAT$^\dagger$; $b=1$ separately $129$\,s & $9$ sets $X$; $6$ by plane tables, $3$ table problems ($12$--$129$\,s)\\
+\bottomrule
+\end{tabular}
+\caption{All classes of subgroups of prime order of $\PGaL(4,9)$; every run reported unsatisfiability. Times are single-thread wall-clock times on a shared $2$-core machine. $^\dagger$: DRAT proof checked with drat-trim.}\label{tab:results}
+\end{table}
+
+\begin{theorem}\label{thm:main}
+Theorem~B holds.
+\end{theorem}
+\begin{proof}
+A non-trivial stabiliser contains an element of prime order. By Proposition~\ref{prop:params} we may assume that $K$ has type $(2,5)$, and by Proposition~\ref{prop:classes} the subgroup it generates is conjugate to one in Table~\ref{tab:classes}. Each class is excluded by Propositions~\ref{prop:three}, \ref{prop:spread} and Corollary~\ref{cor:seven}, or by the computations of Table~\ref{tab:results}.
+\end{proof}
+
+\section{First results for $q=25$}\label{sec:q25}
+
+Granted~\cite{Mar26}, the first open case is $\PG(3,25)$: sets of type $(8,13)$ of size $6573$ or $6448$ whose plane sections have $248$ or $273$ points. The primes dividing $|\PGaL(4,25)|$ are $2,3,5,7,13,31,313$. We built $\PG(3,25)$ ($16276$ points, $407526$ lines) with the same tools as for $q=9$ and checked it on the Hermitian surface $x_0^6+x_1^6+x_2^6+x_3^6=0$ ($3276$ points, line intersections $1,6,26$).
+\begin{itemize}
+\item Order $5$ (the characteristic), fixed-point-free involutions and elements of order $13$ of spread type are excluded by Theorem~C.
+\item Order $313$ (Singer type): by Theorem~C(3), $|K|=6573=21\cdot313$; the orbit model ($52$ orbits, $990$ line orbits) is infeasible (CP-SAT, $4$\,s). Control: with line values $\{0,1,2\}$ and $626$ points the same model is solved at once (an elliptic quadric).
+\item Orders $31$ and $7$ (an irreducible cubic block plus a fixed point $P_0$ and an invariant plane $\pi_0$). Here $31=s^2+s+1$ and $7\mid s^2-s+1=21$, so Theorem~D(1) applies.
+\begin{itemize}
+\item For $r=31$: $K\cap\pi_0$ is a union of eight of the $21$ Baer subplanes (all $\binom{21}8=203490$ such unions are sets of type $(8,13)$, Remark~\ref{rem:baer}); $P_0\in K$ if and only if $|K|=6573$; and by Theorem~D(2) exactly $8+5[P_0\in K]$ of the $21$ classes of lines through $P_0$ are $13$-lines. The normaliser of $\langle g\rangle$ induces on the $21$ subplanes the group $\mathbb{Z}_{21}\rtimes\langle4\rangle$ of order $63$, which has $3240$ orbits on the possible sections. For each of them the remaining problem has $505$ orbit variables and $13146$ line orbits; CP-SAT did not decide the first case within $300$\,s, even with the redundant plane conditions ($526$ plane orbits) added, nor within $600$\,s with the parametrisation of the solutions modulo~$5$ (see the remark after Proposition~\ref{prop:o7}) added. This case remains open.
+\item For $r=7$: $K\cap\pi_0$ is a $273$-set of type $(8,13)$ invariant under the subgroup of order $7$ of a Singer group of $\PG(2,25)$, and $P_0\in K$ if and only if $|K|=6448$. By Proposition~\ref{prop:o7} below there is no such planar set, so no element of order $7$ stabilises $K$.
+\end{itemize}
+\item Order $13$, type $Q\oplus1\oplus1$ ($Q$ a $2\times2$ block of order $13$). The element fixes a line $\ell_0$ pointwise and a line $m_0$ without fixed points, and every point off $m_0$ lies in exactly one of the $26$ invariant planes $\sigma_R=\langle m_0,R\rangle$, $R\in\ell_0$, on which $g$ acts as the planar collineation $Q\oplus1$. By Lemma~\ref{lem:inv}, $m_0$ is a $13$-line consisting of one of its two $g$-orbits, $\sigma_R$ is a $248$-plane if $R\in K$ and a $273$-plane otherwise, and $|K|=6573$ or $6448$ according as $|K\cap\ell_0|=8$ or $13$. We determined all planar sections: there are exactly $1464$ sets of type $(8,13)$ and size $248$ in $\PG(2,25)$ that are invariant under $Q\oplus1$ and contain its fixed point ($732$ for each choice of the orbit on $m_0$), and $636$ of size $273$ that do not contain it. So $K$ is given by $26$ such sections agreeing on $m_0$, and the only further conditions come from the $25^4$ lines skew to $m_0$ ($30049$ orbits). In coordinates where the skew lines are the graphs $\{(Ly,y)\}$ of the $2\times2$ matrices $L$, these say that $L\mapsto\sum_{R}\mathbf 1_{S_R}(Lr_R)$ takes only the values $8$ and $13$, where $S_R\subseteq\F_{25}^2$ is the affine part of the section of $\sigma_R$ and $r_R$ a representative of $R$. Using the centraliser we may fix the orbit on $m_0$, three points of $\ell_0$ in $K$, and the section of one plane up to a group of order $24$ ($82$ cases). CP-SAT with table constraints did not decide the first of these cases within two hours; this case also remains open.
+\item Order $3$: homologies have their centre in $K$ by Theorem~D(3), since $3\mid s+1=6$. Involutions: Theorem~D(4) applies to Baer involutions; the elliptic quadric of the Baer subgeometry and a single point satisfy its counting conditions, so they do not exclude this case.
+\end{itemize}
+
+\begin{proposition}\label{prop:o7}
+No set of type $(8,13)$ and size $273$ in $\PG(2,25)$ is invariant under a collineation of order $7$. Consequently, no set of type $(8,13)$ with respect to lines in $\PG(3,25)$ admits a collineation of order $7$.
+\end{proposition}
+\begin{proof}
+Since $7\nmid 2$, an element $g$ of order $7$ of $\PGaL(4,25)$ lies in $\PGL(4,25)$, and since $25$ has order $3$ modulo $7$ its matrix is the sum of an irreducible cubic block and a $1\times1$ block. So $g$ fixes a point $P_0$ and a plane $\pi_0$, on which it acts as an element of order $7$; by Theorem~D(1), $K\cap\pi_0$ is a set of type $(8,13)$ with $273$ points. The Sylow $7$-subgroups of $\PGL(3,25)$ have order $7$, so every subgroup of order $7$ of $\PGaL(3,25)$ is conjugate to the subgroup $H$ of order $7$ of a fixed Singer group. The second statement therefore follows from the first, and it suffices to consider $H$.
+
+Identify the points of $\PG(2,25)$ with $\mathbb{Z}_{651}$ by a Singer cycle, so that the lines are the translates of a Singer difference set $D$, $|D|=26$, and $H=93\mathbb{Z}_{651}$. An $H$-invariant set is $K=\{x: x\bmod 93\in S\}$ with $S\subseteq\mathbb{Z}_{93}$, $|S|=39$, and $K$ has type $(8,13)$ if and only if
+\[
+N(u)=\#\{d\in D:\ (d\bmod 93)+u\in S\}\in\{8,13\}\quad\text{for all }u\in\mathbb{Z}_{93}.
+\]
+Put $n_k=|S\cap(k+31\mathbb{Z}_{93})|\in\{0,1,2,3\}$ for $k\in\mathbb{Z}_{31}$. Adding the conditions for the three $u$ with $u\equiv t\pmod{31}$ gives
+\[
+\textstyle\sum_k n_k=39,\qquad (An)_t=\sum_{d\in D}n_{(d+t)\bmod 31}\in\{24,29,34,39\}\quad(t\in\mathbb{Z}_{31}),
+\]
+where $A$ is the $31\times31$ circulant whose first row counts the elements of $D$ in each residue class modulo $31$. In particular $An\equiv4\cdot\mathbf 1\pmod 5$. Over $\F_5$ the matrix $A$ has rank $16$, so $n\bmod5$ is determined by its $15$ coordinates outside a set of pivot columns, and as $0\le n_k\le3<5$, so is $n$. Running over the $4^{15}$ choices of these coordinates gives exactly $199299$ vectors $n$ that satisfy all conditions. The maps $k\mapsto mk+t$ with $m\in\{1,5,25\}$ and $t\in\mathbb{Z}_{31}$ are induced by translations and by the multiplier $5$ of $D$, which normalise $H$; they preserve the conditions and leave $2163$ orbits. For each orbit representative, choosing $n_k$ of the three classes $k,k+31,k+62$ of $\mathbb{Z}_{93}$ so that all $N(u)\in\{8,13\}$ is infeasible: CP-SAT proves this in at most $0.03$\,s per case, and CaDiCaL with a totaliser encoding confirms all $2163$ cases (seven minutes in total).
+\end{proof}
+
+The enumeration was repeated by an independent vectorised program with a different choice of pivots, with the same $199299$ vectors. As a positive control, the same programs with intersection numbers $\{1,6\}$ and $126$ points find, in one of the $66$ classes, a set of type $(1,6)$ (a unital) invariant under $H$, which was checked directly in $\mathbb{Z}_{651}$. Without the reduction modulo $5$, the $93$-variable problem was not decided by CP-SAT in $1800$\,s, by CaDiCaL in $48$ minutes, or by local search. The same reduction gives nothing comparable in three dimensions: for the order-$31$ model the orbit--line incidence matrix has $\F_5$-rank $380$ on $526$ orbits, leaving a space of dimension $146$.
+
+\begin{remark}[Other orders]\label{rem:othero}
+The argument applies to any odd square $q=s^2$ and prime $r\mid s^2-s+1$ with $q$ of order $3$ modulo $r$, provided the projected conditions, which hold modulo $s$, determine the projected vector. For $q=49$ (sets of type $(18,25)$, plane sections of size $1026$ or $1075$) and $r=43$, an invariant plane section has $1075=25\cdot43$ points, so it is given by $S\subseteq\mathbb{Z}_{57}$ with $|S|=25$. The projection to $\mathbb{Z}_{19}$ (rank $10$ modulo $7$) has $95$ solutions in $3$ classes under $k\mapsto mk+t$, $m\in\{1,7,11\}$, and none of them lifts (CP-SAT for the class representatives, and CaDiCaL for all $95$ solutions; the enumeration was repeated with a different choice of pivots); the same programs find the unitals (sets of type $(1,8)$ with $344$ points) invariant under the subgroup of order $43$. As $43\nmid2$, $49$ has order $3$ modulo $43$ and the Sylow $43$-subgroups of $\PGL(3,49)$ have order $43$, the proof of Proposition~\ref{prop:o7} shows that no set of type $(18,25)$ with respect to lines in $\PG(3,49)$ admits a collineation of order $43$. Without the projection, CP-SAT did not decide the $57$-variable problem in $120$\,s. For $q=81$ and $r=73$ the projection to $\mathbb{Z}_{13}$, solved modulo $9$, leaves $12090$ vectors in $314$ classes, and the first lift was not decided in ten minutes; for $q=121$ and $r=37$ the projected systems leave too many free coordinates. A program written for general $q$ reproduces the numbers for $q=25$ ($199299$ vectors, $2163$ classes, no lift).
+\end{remark}
+
+\section{Formal verification}\label{sec:lean}
+The arithmetic content of the hand proofs is formalised in Lean~4 (version 4.25, core library only, without Mathlib) in the file \texttt{TwoIntersection.lean} of the supplement. It checks:
+for general odd square $q$, the closed forms of Lemma~\ref{lem:closed} (including the standard equations and the planar sizes as polynomial identities), the congruence $m\equiv n\equiv\frac12\pmod p$ used in Theorem~C(1), the spread computation of Theorem~C(2) for $r=2$ and for odd $r\mid q+1$, and the divisibility argument of Theorem~C(3) for primes $r\mid q^2+1$;
+for $q=9$, the finite enumeration behind Proposition~\ref{prop:params} (all $(m,n,k)$ with $0\le m<n\le10$, $1\le k\le819$ that satisfy the standard equations and the integrality conditions), the size and planar quadratics, the numbers in Table~\ref{tab:inv} and the modular equality, the congruences of Lemma~\ref{lem:41137}, the sizes in Lemmas~\ref{lem:hom} and~\ref{lem:biax}, the Baer counting identity and its consequence $b\in\{0,1\}$ or $b\ge9$, and the orbit--stabiliser arithmetic of Proposition~\ref{prop:invariant} and Theorem~A.
+Finite checks use \texttt{decide} evaluated by the kernel; the polynomial identities use \texttt{grind}. The file compiles in about fifteen seconds and uses no axioms beyond \texttt{propext}, \texttt{Quot.sound} and \texttt{Classical.choice}. The geometric reductions themselves (invariant lines and planes, fixed points, spreads) are not formalised.
+
+\section{Discussion}
+
+\emph{Relation to~\cite{Mar26}.} Marshall's proof normalises at a point of $K$: the $2$-secants through a point of $K$ form a set of type $(2,5)$ in the quotient plane, so one of the ten classes of Theorem~A, and the remaining search is split into $1224$ SAT problems whose refutations are certified. Our Theorem~B is a consequence of that result, but it was obtained independently, with other normal forms, encodings and solvers, and it covers every configuration with a non-trivial symmetry. Theorem~A agrees with the planar classification of~\cite{Mar26}, which was compared there with Penttila and Royle. The search without symmetry outlined below is a third, independent route to non-existence for $q=9$.
+
+\emph{General $q$.} For $q\ge25$ the problem is open. For $q=25$, the elements of prime order that are not yet excluded have order $2$, $3$, $13$ (type $Q\oplus1\oplus1$) or $31$. The reduction modulo $p$ used for order $7$ applies whenever an element acts on an invariant plane through a subgroup of a Singer group: modulo $p$ the line conditions on a quotient by a larger subgroup of the Singer group determine part of the coordinates from the others (here $16$ of $31$), which can make an exhaustive search on the quotient possible. Theorem~C and Lemma~\ref{lem:closed} hold in general, and the $n$-lines of a hypothetical example form a Cameron--Liebler line class with parameter $\frac12(q^2+1)$ or $\frac12(q-1)^2$ with only two point characters. For $|K|=K_+$ this is the parameter $\frac12(q^2+1)$ of the Bruen--Drudge family~\cite{BD99}; a hypothetical example would give a Cameron--Liebler class with this parameter and only two point characters.
+
+\emph{Higher dimensions.} A set $A$ of type $(m,n)$ with respect to lines in $\PG(4,q)$ has the property that its $n$-secants form a Cameron--Liebler line class of $\PG(4,q)$ whose point weights take two values. Conversely, a Cameron--Liebler line class of $\PG(4,q)$ whose restrictions to the solids take at most two parameters has point weights taking at most two values, and so is trivial or comes from such a set~\cite[Thm.~C]{Bal26b}. So the existence question in dimension $4$ is the special case of the classification of Cameron--Liebler line classes of $\PG(4,q)$, $q$ an odd square, in which only two solid parameters occur; for $q=9$ it is settled by~\cite{Mar26}, since the solid sections would be sets of type $(2,5)$ in $\PG(3,9)$.
+
+\emph{A search without symmetry.} Theorem~A makes a direct search possible. We record the normal form that we use for it.
+
+\begin{proposition}\label{prop:cubes}
+Every set $K$ of type $(2,5)$ in $\PG(3,9)$ is equivalent under $\PGaL(4,9)$ to one in which
+\begin{enumerate}
+\item the plane $\pi_0:x_3=0$ is a $26$-plane whose section is one of $26_0,26_1,26_2$;
+\item a fixed $5$-line $\ell\subset\pi_0$ of that section is chosen up to its stabiliser ($1$, $4$ and $3$ choices for $26_0,26_1,26_2$);
+\item the plane $\pi_1=\langle\ell,(0,0,0,1)\rangle$ is a $26$-plane, and its section is one of $69$ explicit sets in total, over all choices in (1) and (2).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Every $K$ has $26$-planes (Table~\ref{tab:inv}), and the stabiliser of $\pi_0$ induces $\PGaL(3,9)$ on it, which gives (1); (2) uses the stabiliser of the section. Through the $5$-line $\ell$ there are five $35$-planes if $|K|=260$ and eight if $|K|=287$ (Lemma~\ref{lem:dual}), so at least one $26$-plane other than $\pi_0$. The maps $x\mapsto\lambda x+t$ of $\mathrm{AG}(3,9)=\PG(3,9)\setminus\pi_0$ fix $\pi_0$ pointwise and are transitive on the nine planes through $\ell$ other than $\pi_0$, so this plane may be taken to be $\pi_1$. Its section is a $26$-set of type $(2,5)$ with $K\cap\ell$ prescribed: there are $11340$ or $9882$ of them in $\pi_1$, according to the type of $K\cap\ell$, obtained from Theorem~A. Modulo the translations preserving $\pi_1$, the homotheties with centre $(0,0,0,1)$ and the lifts of the stabiliser of $\ell$ in the stabiliser of the section of $\pi_0$, these fall into $18$ ($26_0$), $11+10+11+5$ ($26_1$) and $5+6+3$ ($26_2$) orbits.
+\end{proof}
+
+So the existence problem reduces to $69$ problems, each with the $172$ points of $\pi_0\cup\pi_1$ fixed and $648$ free points. Over $\F_3$, Lemma~\ref{lem:mod3} leaves an affine space of dimension $131$ for these, so linear algebra alone does not finish the search, but it gives strong propagation. A first SAT experiment (CaDiCaL on a totalizer encoding with line, plane and star conditions, $1.2$ million variables and $16.6$ million clauses) did not settle one such problem within two million conflicts ($28$ minutes); adding the pencil identities of Lemma~\ref{lem:dual} exceeded the $8$\,GB of memory available. So the full search needs substantially more computation, a leaner encoding, a finer split (by a third plane through $\ell$ or by the mod-$3$ structure) and certificates. We leave this, and DRAT certificates for the larger runs of Section~\ref{sec:comp}, to future work.
+
+\emph{Comparison with Penttila and Royle.} \cite{PR95} enumerated sets of type $(m,n)$ in all four planes of order nine; our Theorem~A for $\PG(2,9)$ was obtained independently of their tables.
+
+\subsection*{Data and code}
+The supplementary material contains the code of both computations, the classified plane sections, the admissible Baer fixed parts, and the logs of every run.
+
+\begin{thebibliography}{99}
+\bibitem{BBM97} S. Ball, A. Blokhuis, F. Mazzocca, Maximal arcs in Desarguesian planes of odd order do not exist, \emph{Combinatorica} 17 (1997) 31--41.
+\bibitem{Bal26b} J. Bald, Cameron--Liebler line classes of $\PG(n,7)$, $n\ge4$, are trivial, preprint (2026).
+\bibitem{BD99} A. A. Bruen, K. Drudge, The construction of Cameron--Liebler line classes in $\PG(3,q)$, \emph{Finite Fields Appl.} 5 (1999) 35--45.
+\bibitem{CK86} R. Calderbank, W. M. Kantor, The geometry of two-weight codes, \emph{Bull. London Math. Soc.} 18 (1986) 97--122.
+\bibitem{Co61} A. Cossu, Su alcune propriet\`a dei $\{k,n\}$-archi di un piano proiettivo sopra un corpo finito, \emph{Rend. Mat. e Appl.} (5) 20 (1961) 271--277.
+\bibitem{GaMe14} A. L. Gavrilyuk, K. Metsch, A modular equality for Cameron--Liebler line classes, \emph{J. Combin. Theory Ser. A} 127 (2014) 224--242.
+\bibitem{GM18} A. L. Gavrilyuk, I. Matkin, Cameron--Liebler line classes in $\PG(3,5)$, arXiv:1803.10442.
+\bibitem{Ih23} F. Ihringer, The classification of Boolean degree $1$ functions in high-dimensional finite vector spaces, arXiv:2312.03975.
+\bibitem{Ih24} F. Ihringer, A survey of Cameron--Liebler sets and low degree Boolean functions in Grassmann graphs, arXiv:2411.16288.
+\bibitem{KLPR23} S. Kurz, I. Landjev, F. Pavese, A. Rousseva, The geometry of $(t \bmod q)$-arcs, \emph{Des. Codes Cryptogr.} (2023), arXiv:2211.16793.
+\bibitem{Mar26} L. Marshall, No set of type $(2,5)$ with respect to lines in $\PG(3,9)$: computer-assisted proof with checkers, software and certificates, v1.0.1, 2026, \url{https://github.com/LeeMarshall1113/pg39-type25}, doi:10.5281/zenodo.24451165 (not peer reviewed).
+\bibitem{Pe91} T. Penttila, Cameron--Liebler line classes in $\PG(3,q)$, \emph{Geom. Dedicata} 37 (1991) 245--252.
+\bibitem{PR95} T. Penttila, G. F. Royle, Sets of type $(m,n)$ in the affine and projective planes of order nine, \emph{Des. Codes Cryptogr.} 6 (1995) 229--245.
+\bibitem{TS66} M. Tallini Scafati, $\{k,n\}$-archi di un piano grafico finito, con particolare riguardo a quelli con due caratteri, \emph{Atti Accad. Naz. Lincei Rend.} (8) 40 (1966) 812--818, 1020--1025.
+\bibitem{TS72} M. Tallini Scafati, Calotte di tipo $(m,n)$ in uno spazio di Galois $S_{r,q}$, \emph{Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur.} (8) 53 (1972) 71--81.
+\bibitem{TS76} M. Tallini Scafati, Sui $k$-insiemi di uno spazio di Galois $S_{r,q}$ a due soli caratteri nella dimensione $d$, \emph{Atti Accad. Peloritana} 60 (1976) 782--788.
+\bibitem{WHH14} N. Wetzler, M. J. H. Heule, W. A. Hunt Jr., DRAT-trim: efficient checking and trimming using expressive clausal proofs, SAT 2014, LNCS 8561, 422--429.
+\end{thebibliography}
+\end{document}

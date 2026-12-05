@@ -1,0 +1,26 @@
+Baer      26_0: |S cap Fix| = 0, class size 1
+homology  26_1: centre out, |S cap axis| = 2, class size 1
+homology  26_1: centre out, |S cap axis| = 2, class size 4
+Baer      26_1: |S cap Fix| = 6, class size 4
+homology  26_2: centre out, |S cap axis| = 2, class size 5
+homology  26_2: centre in, |S cap axis| = 5, class size 5
+homology  26_2: centre in, |S cap axis| = 5, class size 1
+homology  35_0: centre out, |S cap axis| = 5, class size 1
+homology  35_1: centre in, |S cap axis| = 2, class size 1
+homology  35_1: centre out, |S cap axis| = 5, class size 4
+homology  35_2: centre in, |S cap axis| = 2, class size 1
+homology  35_3: centre out, |S cap axis| = 5, class size 5
+homology  35_3: centre in, |S cap axis| = 2, class size 5
+homology  35_3: centre out, |S cap axis| = 5, class size 1
+homology  35_4: centre out, |S cap axis| = 5, class size 4
+homology  35_4: centre in, |S cap axis| = 2, class size 1
+Baer      35_4: |S cap Fix| = 7, class size 4
+Baer      35_4: |S cap Fix| = 1, class size 2
+homology  35_5: centre out, |S cap axis| = 5, class size 4
+homology  35_5: centre in, |S cap axis| = 2, class size 1
+Baer      35_5: |S cap Fix| = 3, class size 4
+Baer      35_5: |S cap Fix| = 9, class size 2
+homology  35_6: centre out, |S cap axis| = 5, class size 8
+homology  35_6: centre in, |S cap axis| = 2, class size 1
+homology  35_6: centre in, |S cap axis| = 2, class size 2
+orbits of C(h) on invariant sets: homology 19, Baer 6

@@ -1,0 +1,13 @@
+# console output of: python3 planar25.py singer 120   (3 Dec 2026)
+Singer subgroup of order 31, size 248: OPTIMAL, 203490 invariant sets (21 orbits, 66.0s); line values [8, 13]
+Singer subgroup of order 31, size 273: INFEASIBLE, 0 invariant sets (21 orbits, 0.0s)
+Singer subgroup of order 7, size 248: INFEASIBLE, 0 invariant sets (93 orbits, 0.0s)
+Singer subgroup of order 7, size 273: UNKNOWN, 0 invariant sets (93 orbits, 120.0s)
+Singer subgroup of order 3, size 248: INFEASIBLE, 0 invariant sets (217 orbits, 0.0s)
+Singer subgroup of order 3, size 273: UNKNOWN, 0 invariant sets (217 orbits, 120.0s)
+Singer subgroup of order 21, size 248: INFEASIBLE, 0 invariant sets (31 orbits, 0.0s)
+Singer subgroup of order 21, size 273: INFEASIBLE, 0 invariant sets (31 orbits, 14.9s)
+Singer subgroup of order 93, size 248: INFEASIBLE, 0 invariant sets (7 orbits, 0.0s)
+Singer subgroup of order 93, size 273: INFEASIBLE, 0 invariant sets (7 orbits, 0.0s)
+Singer subgroup of order 217, size 248: INFEASIBLE, 0 invariant sets (3 orbits, 0.0s)
+Singer subgroup of order 217, size 273: INFEASIBLE, 0 invariant sets (3 orbits, 0.0s)

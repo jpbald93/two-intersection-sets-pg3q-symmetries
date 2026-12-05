@@ -1,0 +1,219 @@
+p2a_S1_PQ2_C0 orbits 456 line constraints 3822 units 20
+p2a_S2_PQ2_C0 orbits 456 line constraints 3822 units 20
+p2d_P0 orbits 430 line constraints 3796 units 91
+{"case": "p2a_S2_PQ2_C0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 600}
+{"case": "p2a_S1_PQ2_C0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 600}
+p2a_S2_PQ2_C1 orbits 456 line constraints 3822 units 20
+p2a_S1_PQ2_C1 orbits 456 line constraints 3822 units 20
+p2a_H3 orbits 456 line constraints 3822 units 91
+p2d_P1 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 23.22}
+p2d_P2 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 88.94}
+p2d_P3 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 170.02}
+p2d_P4 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 29.3}
+p2d_P5 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 56.76}
+p2d_P0e orbits 430 line constraints 3796 units 131
+p2d_P0e_Q0 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.9}
+p2d_P0e_Q1 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.09}
+p2d_P0e_Q2 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.53}
+p2d_P0e_Q3 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.9}
+p2d_P0e_Q4 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.19}
+p2d_P0e_Q5 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.33}
+p2d_P0e_Q6 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.09}
+p2d_P0e_Q7 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.16}
+p2a_H4_Q0 orbits 456 line constraints 3822 units 182
+p2a_H4_Q1 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.15}
+p2a_H4_Q2 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.68}
+p2a_H4_Q3 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 4.82}
+p2a_H4_Q4 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.32}
+p2a_H3_Q1 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 35.25}
+p2a_H3_Q0 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.74}
+p2a_H3_Q3 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.39}
+p2a_H3_Q2 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.59}
+p2a_H3_Q5 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 4.91}
+p2a_H3_Q7 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 44.95}
+p2a_H3_Q4 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.17}
+p2a_H3_Q9 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 10.92}
+p2a_H3_Q6 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.45}
+p2a_H3_Q11 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.82}
+p2a_H3_Q8 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.62}
+p2a_H3_Q13 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q8", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 22.33}
+{"case": "p2a_H3_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.92}
+p2a_H3_Q10 orbits 456 line constraints 3822 units 182
+p2a_H3_Q15 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.01}
+p2a_H3_Q17 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.1}
+p2a_H3_Q19 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 16.86}
+p2a_H3_Q12 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q19", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.73}
+p2a_H3_Q21 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.32}
+p2a_H3_Q14 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q14", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.1}
+p2a_H3_Q16 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q21", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.74}
+p2a_H2_Q1 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.23}
+p2a_H3_Q18 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.57}
+{"case": "p2a_H3_Q18", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.4}
+p2a_H2_Q3 orbits 456 line constraints 3822 units 182
+p2a_H3_Q20 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H3_Q20", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.07}
+p2a_H2_Q0 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 50.33}
+p2a_H2_Q5 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.29}
+p2a_H2_Q7 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 28.32}
+p2a_H2_Q9 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 22.53}
+p2a_H2_Q11 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 33.55}
+p2a_H2_Q13 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 152.89}
+p2a_H2_Q2 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 16.51}
+p2a_H2_Q15 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.48}
+p2a_H2_Q4 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 49.65}
+p2a_H2_Q17 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 24.8}
+p2a_H2_Q19 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q19", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 125.14}
+p2a_H2_Q21 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q21", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 58.46}
+p2a_H2_Q23 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 300}
+p2a_H2_Q6 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H2_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 176.6}
+p2a_H2_Q8 orbits 456 line constraints 3822 units 182
+{"case": "p2a_H4_Q0", "solver": "CaDiCaL-1.5.3 (line constraints, WLOG units as assumptions, batch)", "result": "UNSAT", "seconds": 71.57}
+{"case": "p2a_H4_Q1", "solver": "CaDiCaL-1.5.3 (line constraints, WLOG units as assumptions, batch)", "result": "UNSAT", "seconds": 22.77}
+p2a_V2_Q1 orbits 456 line constraints 3822 units 182
+p2a_V2_Q0 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 57.54}
+p2a_V2_Q2 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 20.03}
+p2a_V2_Q4 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 104.63}
+p2a_V2_Q3 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 103.05}
+p2a_V2_Q6 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 108.66}
+p2a_V2_Q8 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 226.34}
+p2a_V2_Q5 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 23.59}
+p2a_V2_Q7 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 85.11}
+p2a_V2_Q9 orbits 456 line constraints 3822 units 182
+p2a_V2_Q12 orbits 456 line constraints 3822 units 182
+p2a_V2_Q16 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 108.61}
+p2a_V1_Q0 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 27.0}
+p2a_V1_Q4 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V2_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 152.26}
+p2a_V2_Q20 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 112.47}
+p2a_V1_Q6 orbits 456 line constraints 3822 units 182
+Exception in thread Thread-1:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/threading.py", line 1345, in run
+    self.function(*self.args, **self.kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/pg39/sat_inv.py", line 153, in <lambda>
+    timer = threading.Timer(maxs, lambda: s.interrupt()); timer.start()
+                                          ~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pysat/solvers.py", line 2419, in interrupt
+    raise NotImplementedError('Limited solve is currently unsupported by CaDiCaL.')
+NotImplementedError: Limited solve is currently unsupported by CaDiCaL.
+{"case": "p2a_V2_Q20", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 491.5}
+p2a_V1_Q1 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.67}
+p2a_V1_Q5 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 430.15}
+p2a_V1_Q9 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 47.83}
+p2a_V1_Q11 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 38.85}
+p2a_V1_Q16 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 56.06}
+p2a_V0_Q1 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.43}
+p2a_V0_Q3 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 33.44}
+p2a_V0_Q5 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 51.78}
+p2a_V0_Q7 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 424.52}
+{"case": "p2a_V0_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 147.93}
+p2a_V1_Q7 orbits 456 line constraints 3822 units 182
+p2a_V0_Q9 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.93}
+p2a_V1_Q10 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 54.21}
+p2a_V0_Q11 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 19.03}
+p2a_V0_Q13 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 99.07}
+p2a_V1_Q15 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 110.66}
+p2a_V0_Q15 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.11}
+p2a_V0_Q17 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V1_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 99.72}
+p2a_V0_Q0 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 20.25}
+{"case": "p2a_V0_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 46.14}
+p2a_V0_Q2 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 28.12}
+p2a_V0_Q4 orbits 456 line constraints 3822 units 182
+p2a_V0_Q8 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 112.46}
+p2a_V0_Q6 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q8", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 89.86}
+p2a_V0_Q12 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 53.51}
+p2a_V0_Q16 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 127.39}
+p2a_V0_Q10 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 46.24}
+p2a_V0_Q14 orbits 456 line constraints 3822 units 182
+{"case": "p2a_V0_Q14", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.94}
+{"case": "p2a_V0_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 209.43}

@@ -1,0 +1,5 @@
+T#1: 4 D-cases
+  T#1 D#0 (0, 1) pstar=None: complete, 0 new, 69120 pre-blocked, 22s
+  T#1 D#1 (0, 3) pstar=21: complete, 0 new, 69120 pre-blocked, 22s
+  T#1 D#2 (0, 7) pstar=25: complete, 0 new, 69120 pre-blocked, 10s
+  T#1 D#3 (3, 5) pstar=21: complete, 0 new, 69120 pre-blocked, 156s

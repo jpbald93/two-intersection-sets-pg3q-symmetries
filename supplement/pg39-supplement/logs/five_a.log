@@ -1,0 +1,4 @@
+options: P in S (26-planes): 2; P not in S (35-planes): 4
+order 5 (Q+1+1): |S cap l|=2 T=(0, 1): INFEASIBLE (0.2s, 1313 skew-line orbits)
+order 5 (Q+1+1): |S cap l|=5 T=(0, 1, 2, 3, 4): INFEASIBLE (0.0s, 1313 skew-line orbits)
+order 5 (Q+1+1): |S cap l|=5 T=(0, 1, 2, 4, 6): INFEASIBLE (0.0s, 1313 skew-line orbits)

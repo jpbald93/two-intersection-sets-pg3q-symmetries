@@ -1,0 +1,8 @@
+p5a orbits 164 line constraints 1558 clauses 813440
+{"case": "p5a", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 9.63}
+p5c orbits 172 line constraints 1494 clauses 755445
+{"case": "p5c", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 188.78}
+p2a_frame orbits 456 line constraints 3822 clauses 2058606
+{"case": "p2a_frame", "solver": "Glucose4, aux-free truth-table encoding", "result": "TIMEOUT", "seconds": 900.36}
+p5b orbits 164 line constraints 1494 clauses 731856
+{"case": "p5b", "solver": "Glucose4, aux-free truth-table encoding", "result": "UNSAT", "seconds": 921.43}

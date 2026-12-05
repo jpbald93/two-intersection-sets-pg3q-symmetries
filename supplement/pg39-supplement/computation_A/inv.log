@@ -1,0 +1,19 @@
+p2b_22 orbits 420 line constraints 3782 units 20
+{"case": "p2b_22", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 132.57}
+p2b_55 orbits 420 line constraints 3782 units 6
+{"case": "p2b_55", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 105.27}
+p2b_25 orbits 420 line constraints 3782 units 13
+{"case": "p2b_25", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 96.93}
+p2d_1 orbits 430 line constraints 3796 units 40
+{"case": "p2d_1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 128.83}
+p2d_0 orbits 430 line constraints 3796 units 40
+p2d_0x orbits 430 line constraints 3796 units 52
+{"case": "p2d_0x", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 600}
+p2d_2a orbits 430 line constraints 3796 units 10
+{"case": "p2d_2a", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 400}
+p2d_2b orbits 430 line constraints 3796 units 4
+{"case": "p2d_2b", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 400}
+p2a_frameC0 orbits 456 line constraints 3822 units 5
+p2a_frameC1 orbits 456 line constraints 3822 units 5
+{"case": "p2a_frameC1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 2139}
+{"case": "p2a_frameC0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "TIMEOUT", "seconds": 2618}

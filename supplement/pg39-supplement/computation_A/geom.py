@@ -1,0 +1,145 @@
+"""PG(3,9) (and PG(2,9)) over GF(9) = GF(3)[i]/(i^2+1); element a+b*i encoded as a+3b."""
+import numpy as np, itertools
+
+# ---------- GF(9) ----------
+def _mul(x, y):
+    a, b = x % 3, x // 3; c, d = y % 3, y // 3
+    re = (a * c - b * d) % 3; im = (a * d + b * c) % 3
+    return re + 3 * im
+ADD = np.array([[((x % 3 + y % 3) % 3) + 3 * ((x // 3 + y // 3) % 3) for y in range(9)] for x in range(9)], dtype=np.int8)
+MUL = np.array([[_mul(x, y) for y in range(9)] for x in range(9)], dtype=np.int8)
+NEG = np.array([((-(x % 3)) % 3) + 3 * ((-(x // 3)) % 3) for x in range(9)], dtype=np.int8)
+INV = np.zeros(9, dtype=np.int8)
+for x in range(1, 9):
+    for y in range(1, 9):
+        if MUL[x, y] == 1: INV[x] = y
+FROB = np.array([int(np.int64(MUL[MUL[x, x], x])) for x in range(9)], dtype=np.int8)  # x -> x^3
+PRIM = 4  # 1+i, order 8
+SQUARES = sorted({int(MUL[x, x]) for x in range(1, 9)})
+NONSQ = [x for x in range(1, 9) if x not in SQUARES]
+
+def mat_mul(A, B):
+    A = np.asarray(A); B = np.asarray(B)
+    n, k = A.shape; k2, m = B.shape
+    C = np.zeros((n, m), dtype=np.int8)
+    for i in range(n):
+        for j in range(m):
+            s = 0
+            for t in range(k):
+                s = ADD[s, MUL[A[i, t], B[t, j]]]
+            C[i, j] = s
+    return C
+
+def mat_order(A, maxo=10**6, projective=True):
+    n = A.shape[0]; I = np.eye(n, dtype=np.int8); P = A.copy()
+    for o in range(1, maxo):
+        if projective:
+            d = P[0, 0]
+            if d != 0 and np.array_equal(P, MUL[d][I]) : return o
+            if np.count_nonzero(P - np.diag(np.diag(P))) == 0 and len(set(np.diag(P).tolist())) == 1: return o
+        elif np.array_equal(P, I): return o
+        P = mat_mul(P, A)
+    return None
+
+def normalize(v):
+    v = np.asarray(v, dtype=np.int8)
+    nz = np.nonzero(v)[0]
+    if len(nz) == 0: return None
+    return INV[v[nz[0]]][v] if False else MUL[INV[v[nz[0]]]][v]
+
+class PG:
+    def __init__(self, dim):
+        self.dim = dim; n = dim + 1; self.n = n
+        pts = []
+        for v in itertools.product(range(9), repeat=n):
+            nz = [x for x in v if x]
+            if nz and nz[0] == 1: pts.append(v)
+        self.pts = np.array(pts, dtype=np.int8)
+        self.N = len(pts)
+        self.index = {tuple(p): i for i, p in enumerate(pts)}
+        self.codes = self._codes(self.pts)
+        self.code2idx = -np.ones(9 ** n, dtype=np.int32)
+        self.code2idx[self.codes] = np.arange(self.N)
+        self._lines(); self._hyperplanes()
+
+    def _codes(self, V):
+        c = np.zeros(len(V), dtype=np.int64)
+        for j in range(V.shape[1]): c = c * 9 + V[:, j].astype(np.int64)
+        return c
+
+    def idx_of_vectors(self, V):
+        """V: (N, n) array of nonzero vectors -> point indices (normalizes)."""
+        V = np.asarray(V, dtype=np.int8)
+        first = np.argmax(V != 0, axis=1)
+        lead = V[np.arange(len(V)), first]
+        inv = INV[lead]
+        W = MUL[inv[:, None], V]
+        return self.code2idx[self._codes(W)]
+
+    def _lines(self):
+        seen = {}
+        lines = []
+        N = self.N; P = self.pts
+        for a in range(N):
+            for b in range(a + 1, N):
+                if (a, b) in seen: continue
+                # points a + c b (c in GF9) and b
+                V = np.array([ADD[P[a], MUL[c][P[b]]] for c in range(9)], dtype=np.int8)
+                ids = sorted(set(self.idx_of_vectors(V).tolist()) | {b})
+                for x, y in itertools.combinations(ids, 2): seen[(x, y)] = 1
+                lines.append(ids)
+        self.lines = np.array(lines, dtype=np.int32)
+        self.line_index = {tuple(l): i for i, l in enumerate(lines)}
+
+    def _hyperplanes(self):
+        P = self.pts.astype(np.int64)
+        H = []
+        for u in self.pts:  # dual coordinates
+            s = np.zeros(self.N, dtype=np.int8)
+            for j in range(self.n):
+                s = ADD[s, MUL[u[j]][self.pts[:, j]]]
+            H.append(np.nonzero(s == 0)[0])
+        self.hyps = np.array(H, dtype=np.int32)
+
+    # ----- group action -----
+    def perm_of_matrix(self, A, frob=False):
+        """point permutation x -> x A^T (column-vector action A x); optional Frobenius x -> x^3 first."""
+        V = self.pts
+        if frob: V = FROB[V]
+        A = np.asarray(A, dtype=np.int8)
+        W = np.zeros_like(V)
+        for i in range(self.n):
+            s = np.zeros(len(V), dtype=np.int8)
+            for j in range(self.n):
+                s = ADD[s, MUL[A[i, j]][V[:, j]]]
+            W[:, i] = s
+        return self.idx_of_vectors(W)
+
+def perm_order(p):
+    p = np.asarray(p); N = len(p); seen = np.zeros(N, bool); o = 1
+    from math import gcd
+    for i in range(N):
+        if seen[i]: continue
+        l = 0; j = i
+        while not seen[j]: seen[j] = True; j = p[j]; l += 1
+        o = o * l // gcd(o, l)
+    return o
+
+def orbits(N, gens):
+    """orbits of the group generated by permutations gens on range(N)."""
+    parent = list(range(N))
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    for g in gens:
+        for i in range(N):
+            a, b = find(i), find(int(g[i]))
+            if a != b: parent[a] = b
+    lab = {}
+    orb = np.zeros(N, dtype=np.int32)
+    for i in range(N):
+        r = find(i)
+        if r not in lab: lab[r] = len(lab)
+        orb[i] = lab[r]
+    return orb, len(lab)

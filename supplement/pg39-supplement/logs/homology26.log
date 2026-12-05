@@ -1,0 +1,18 @@
+homology, axis section = 26-class #0, centre in S:
+   tables built (9.2s): sizes min 4 max 92 total 6084; CP-SAT INFEASIBLE (0.0s)
+  -> INFEASIBLE (9.2s)
+homology, axis section = 26-class #0, centre not in S:
+   tables built (42.9s): sizes min 40 max 96 total 7280; CP-SAT INFEASIBLE (0.1s)
+  -> INFEASIBLE (42.9s)
+homology, axis section = 26-class #1, centre in S:
+   tables built (8.6s): sizes min 2 max 92 total 6068; CP-SAT INFEASIBLE (0.0s)
+  -> INFEASIBLE (8.6s)
+homology, axis section = 26-class #1, centre not in S:
+   tables built (37.3s): sizes min 40 max 104 total 7792; CP-SAT INFEASIBLE (0.1s)
+  -> INFEASIBLE (37.3s)
+homology, axis section = 26-class #2, centre in S:
+   tables built (8.1s): sizes min 2 max 92 total 6042; CP-SAT INFEASIBLE (0.0s)
+  -> INFEASIBLE (8.1s)
+homology, axis section = 26-class #2, centre not in S:
+   tables built (40.7s): sizes min 40 max 104 total 8624; CP-SAT INFEASIBLE (0.1s)
+  -> INFEASIBLE (40.7s)

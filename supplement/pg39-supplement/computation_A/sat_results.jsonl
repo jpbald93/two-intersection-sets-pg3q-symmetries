@@ -1,0 +1,129 @@
+{"case": "p7", "allowed": [1, 4, 10], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "SAT", "seconds": 0.01, "size": 820, "line_values": [10]}
+{"case": "p7", "allowed": [1, 4, 10], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "SAT", "seconds": 1.99, "size": 280, "line_values": [1, 4, 10]}
+{"case": "p7", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 0.04}
+{"case": "p41", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 0.0}
+{"case": "p13", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 1.38}
+{"case": "p5a", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 23.37}
+{"case": "p5c", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 33.48}
+{"case": "p2b_22", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 132.57}
+{"case": "p2b_55", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 105.27}
+{"case": "p2b_25", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 96.93}
+{"case": "p2d_1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 128.83}
+{"case": "p5c_plain+planes", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 47.8}
+{"case": "p5b_wlog", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 1177.6}
+{"case": "p3a", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 0.01}
+{"case": "p3b", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 0.01}
+{"case": "p3c", "allowed": [2, 5], "solver": "CaDiCaL-1.5.3 (line constraints only)", "result": "UNSAT", "seconds": 0.0}
+{"case": "p41", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 0.01, "drat": "VERIFIED", "drat_seconds": 0.1, "proof_MB": 0.0}
+{"case": "p7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 0.06, "drat": "VERIFIED", "drat_seconds": 0.3, "proof_MB": 0.0}
+{"case": "p3a", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 0.0, "drat": "VERIFIED", "drat_seconds": 0.8, "proof_MB": 8.7}
+{"case": "p3b", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 0.0, "drat": "VERIFIED", "drat_seconds": 0.9, "proof_MB": 9.7}
+{"case": "p3c", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 0.0, "drat": "VERIFIED", "drat_seconds": 0.9, "proof_MB": 6.8}
+{"case": "p13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 1.85, "drat": "VERIFIED", "drat_seconds": 1.5, "proof_MB": 7.1}
+{"case": "p2d_P1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 23.22}
+{"case": "p2d_P2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 88.94}
+{"case": "p2d_P3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 170.02}
+{"case": "p2d_P4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 29.3}
+{"case": "p2d_P5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 56.76}
+{"case": "p2d_P0e_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.9}
+{"case": "p2d_P0e_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.09}
+{"case": "p2d_P0e_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.53}
+{"case": "p2d_P0e_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.9}
+{"case": "p2d_P0e_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.19}
+{"case": "p2d_P0e_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.33}
+{"case": "p2d_P0e_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.09}
+{"case": "p2d_P0e_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.16}
+{"case": "p2a_H4_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.15}
+{"case": "p2a_H4_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.68}
+{"case": "p2a_H4_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 4.82}
+{"case": "p2a_H4_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.32}
+{"case": "p2a_H4_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 35.25}
+{"case": "p2a_H3_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.74}
+{"case": "p2a_H3_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.39}
+{"case": "p2a_H3_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.59}
+{"case": "p2a_H3_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 4.91}
+{"case": "p2a_H3_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 44.95}
+{"case": "p2a_H3_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.17}
+{"case": "p2a_H3_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 10.92}
+{"case": "p2a_H3_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.45}
+{"case": "p2a_H3_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.82}
+{"case": "p2a_H3_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.62}
+{"case": "p2a_H3_Q8", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 22.33}
+{"case": "p2a_H3_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.92}
+{"case": "p2a_H3_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.01}
+{"case": "p2a_H3_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.1}
+{"case": "p2a_H3_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 16.86}
+{"case": "p2a_H3_Q19", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.73}
+{"case": "p2a_H3_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.32}
+{"case": "p2a_H3_Q14", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.1}
+{"case": "p2a_H3_Q21", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.74}
+{"case": "p2a_H3_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 13.23}
+{"case": "p2a_H2_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.57}
+{"case": "p2a_H3_Q18", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.4}
+{"case": "p2a_H3_Q20", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.07}
+{"case": "p2a_H2_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 50.33}
+{"case": "p2a_H2_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.29}
+{"case": "p2a_H2_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 28.32}
+{"case": "p2a_H2_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 22.53}
+{"case": "p2a_H2_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 33.55}
+{"case": "p2a_H2_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 152.89}
+{"case": "p2a_H2_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 16.51}
+{"case": "p2a_H2_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 17.48}
+{"case": "p2a_H2_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 49.65}
+{"case": "p2a_H2_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 24.8}
+{"case": "p2a_H2_Q19", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 125.14}
+{"case": "p2a_H2_Q21", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 58.46}
+{"case": "p2a_H2_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 176.6}
+{"case": "p2a_V2_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 57.54}
+{"case": "p2a_V2_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 20.03}
+{"case": "p2a_V2_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 104.63}
+{"case": "p2a_V2_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 103.05}
+{"case": "p2a_V2_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 108.66}
+{"case": "p2a_V2_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 226.34}
+{"case": "p2a_V2_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 23.59}
+{"case": "p2a_V2_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 85.11}
+{"case": "p2a_H4_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.39}
+{"case": "p2a_H4_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 5.01}
+{"case": "p2a_V2_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 108.61}
+{"case": "p2a_V1_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 27.0}
+{"case": "p2a_V2_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 152.26}
+{"case": "p2a_V1_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 112.47}
+{"case": "p2a_V2_Q20", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 491.5}
+{"case": "p2a_V1_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 15.67}
+{"case": "p2a_V1_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 430.15}
+{"case": "p2a_V1_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 47.83}
+{"case": "p2a_V1_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 38.85}
+{"case": "p2a_V1_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 56.06}
+{"case": "p2a_V0_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.43}
+{"case": "p2a_V0_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 33.44}
+{"case": "p2a_V0_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 51.78}
+{"case": "p2a_V1_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 424.52}
+{"case": "p2a_V0_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 147.93}
+{"case": "p2a_V1_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 18.93}
+{"case": "p2a_V0_Q9", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 54.21}
+{"case": "p2a_V0_Q11", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 19.03}
+{"case": "p2a_V1_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 99.07}
+{"case": "p2a_V0_Q13", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 110.66}
+{"case": "p2a_V0_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.11}
+{"case": "p2a_V1_Q15", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 99.72}
+{"case": "p2a_V0_Q17", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 20.25}
+{"case": "p2a_V0_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 46.14}
+{"case": "p2a_V0_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 28.12}
+{"case": "p2a_V0_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 112.46}
+{"case": "p2a_V0_Q8", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 89.86}
+{"case": "p2a_V0_Q12", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 53.51}
+{"case": "p2a_V0_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 127.39}
+{"case": "p2a_V0_Q10", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 46.24}
+{"case": "p2a_V0_Q14", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 21.94}
+{"case": "p2a_V0_Q16", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 209.43}
+{"case": "p2d_P0e_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.25, "drat": "VERIFIED", "drat_seconds": 10.7, "proof_MB": 48.4}
+{"case": "p2d_P0e_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.65, "drat": "VERIFIED", "drat_seconds": 14.6, "proof_MB": 52.6}
+{"case": "p2d_P0e_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.39, "drat": "VERIFIED", "drat_seconds": 14.4, "proof_MB": 64.2}
+{"case": "p2d_P0e_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 9.33, "drat": "VERIFIED", "drat_seconds": 19.3, "proof_MB": 54.6}
+{"case": "p2d_P0e_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.05, "drat": "VERIFIED", "drat_seconds": 16.3, "proof_MB": 49.3}
+{"case": "p2d_P0e_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 12.4, "drat": "VERIFIED", "drat_seconds": 19.3, "proof_MB": 58.3}
+{"case": "p2d_P0e_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 10.34, "drat": "VERIFIED", "drat_seconds": 15.1, "proof_MB": 53.5}
+{"case": "p2d_P0e_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.85, "drat": "VERIFIED", "drat_seconds": 12.2, "proof_MB": 52.1}
+{"case": "p2d_P1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.92, "drat": "VERIFIED", "drat_seconds": 27.9, "proof_MB": 82.1}
+{"case": "p2d_P4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 30.02, "drat": "VERIFIED", "drat_seconds": 25.3, "proof_MB": 83.3}
+{"case": "p2d_P5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 59.52, "drat": "VERIFIED", "drat_seconds": 44.7, "proof_MB": 133.1}

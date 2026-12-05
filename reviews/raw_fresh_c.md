@@ -1,0 +1,4 @@
+| # | location | severity | what is wrong | why | fix |
+|---|---|---|---|---|---|
+| 1 | Thm A(1), "lift it to $I+N$" | NIT | The proof gives no reason why a lift can be taken unipotent. | A lift satisfies $A^p=\lambda I$. Since $x\mapsto x^p$ is bijective on $\mathbb{F}_q$, we can rescale to get $A^p=I$. Then $(A-I)^p=0$, so $A=I+N$ with $N$ nilpotent. The claim is true, but this step is skipped. | Add one sentence on rescaling. |
+| 2 | Thm A(3), "order of $q$ mod $r$ is 4, so $g$ acts irreducibly" | MINOR | The step from the order of $q$ to irreducibility is not justified. It needs a lift with $A^r=I$, and that rescaling needs $r\nmid q-1$. | $\gcd(q^2+1,q-1)\mid 2$, so the $r$-th power map is bijective on $\mathbb{F}_q^*$, and we may take $A^r=I$, $A\neq I$. Then $x^r-1=(x-1)\cdot$(irreducible quartics). So the characteristic polynomial is one irreducible quartic, and $A$

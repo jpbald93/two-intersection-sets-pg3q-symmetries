@@ -1,0 +1,6 @@
+3D orbits 1276 planar orbits 51
+m0 orbits (3D) [0, 625]
+skew line orbits 30049
+248-sections with the fixed m0-orbit: 732
+orbit representatives 82 sizes [4, 8, 12, 24]
+{"case": "a", "idx": 0, "orbit": 24, "status": "UNKNOWN", "t": 600.0}

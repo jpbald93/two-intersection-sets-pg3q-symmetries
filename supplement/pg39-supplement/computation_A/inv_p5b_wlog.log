@@ -1,0 +1,2 @@
+p5b_wlog orbits 164 line constraints 1494 units 2
+{"case": "p5b_wlog", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 1177.6}

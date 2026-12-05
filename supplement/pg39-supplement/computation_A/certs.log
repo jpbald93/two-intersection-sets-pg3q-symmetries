@@ -1,0 +1,22 @@
+p2d_P0e_Q0 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q0", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 6.25, "drat": "VERIFIED", "drat_seconds": 10.7, "proof_MB": 48.4}
+p2d_P0e_Q1 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.65, "drat": "VERIFIED", "drat_seconds": 14.6, "proof_MB": 52.6}
+p2d_P0e_Q2 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q2", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 14.39, "drat": "VERIFIED", "drat_seconds": 14.4, "proof_MB": 64.2}
+p2d_P0e_Q3 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q3", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 9.33, "drat": "VERIFIED", "drat_seconds": 19.3, "proof_MB": 54.6}
+p2d_P0e_Q4 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.05, "drat": "VERIFIED", "drat_seconds": 16.3, "proof_MB": 49.3}
+p2d_P0e_Q5 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 12.4, "drat": "VERIFIED", "drat_seconds": 19.3, "proof_MB": 58.3}
+p2d_P0e_Q6 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q6", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 10.34, "drat": "VERIFIED", "drat_seconds": 15.1, "proof_MB": 53.5}
+p2d_P0e_Q7 orbits 430 line constraints 3796 units 222
+{"case": "p2d_P0e_Q7", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 8.85, "drat": "VERIFIED", "drat_seconds": 12.2, "proof_MB": 52.1}
+p2d_P1 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P1", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 26.92, "drat": "VERIFIED", "drat_seconds": 27.9, "proof_MB": 82.1}
+p2d_P4 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P4", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 30.02, "drat": "VERIFIED", "drat_seconds": 25.3, "proof_MB": 83.3}
+p2d_P5 orbits 430 line constraints 3796 units 91
+{"case": "p2d_P5", "solver": "CaDiCaL-1.5.3 (line constraints + WLOG units)", "result": "UNSAT", "seconds": 59.52, "drat": "VERIFIED", "drat_seconds": 44.7, "proof_MB": 133.1}
