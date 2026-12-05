@@ -139,3 +139,14 @@ substance, inside `STATEMENT_SHEET.md`, `GATE.md` and `SCOUT.md`. Both are now r
   sha256 `104696f4316b70c22077416b1ece7e32dbc1c4b329752ad9e408102267d9817a`. The format checker
   reports the same three deliberate failures as before (no title block, by the preamble removal of
   §9; the absent hand-check clause) and no others.
+
+## 11. Repository link in §10, 5 December 2026
+
+The paper's Lean paragraph named the pin but not the repository. Josh asked for the link, so §10
+now reads "in the tree `lean/` of the repository <https://github.com/jpbald93/two-intersection-sets-pg3q-symmetries>,
+pinned at commit `6ee71c9`". One sentence changed; no mathematics, no numbering, no other text.
+`PAPER.md` was regenerated from `paper.tex` and differs in that line only. Rebuilt with xelatex
+twice: 23 pages, no missing glyphs, PDF sha256
+`b11619f9718a3ac25222cdd36d488b1ad01e25685a5028c0c96ed8353f74e61a`. The format checker reports the
+same three deliberate failures as in §10 and nothing else. The repository was advanced to v1.0.1 with
+this PDF and a rebuilt deposit; the Lean tree is untouched at the pin.

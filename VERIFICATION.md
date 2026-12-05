@@ -129,6 +129,12 @@ xelatex twice, no missing glyphs, 23 pages, PDF sha256
 `104696f4316b70c22077416b1ece7e32dbc1c4b329752ad9e408102267d9817a`; page 1 carries the title,
 author, date and abstract only.
 
+After the repository was published, §10 gained the repository URL at Josh's request (the link only;
+the pin sentence is otherwise unchanged). The rebuild is recorded in `CHANGE_LOG.md` §11: 23 pages,
+no missing glyphs, PDF sha256
+`b11619f9718a3ac25222cdd36d488b1ad01e25685a5028c0c96ed8353f74e61a`, checker unchanged at the same
+three deliberate failures.
+
 ## 10. Layer map, 1–15
 
 The house ladder is the twelve layers of `AFM/AUDIT_INVENTORY.md` plus layers 13–15 added on

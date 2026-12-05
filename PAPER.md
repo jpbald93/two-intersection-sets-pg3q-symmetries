@@ -488,7 +488,7 @@ Table 5 lists every class and the route that excludes it. Where a computational
 
 ## 10. What the Lean tree checks
 
-The arithmetic content of the paper is formalised in Lean 4 in the tree `lean/`, pinned at commit `6ee71c9` (Lean 4.33.1, Mathlib `0df444a360`). The file `TIV4/Basic.lean` contains 23 declarations and `TIV4/Axioms.lean` prints their axioms.
+The arithmetic content of the paper is formalised in Lean 4 in the tree `lean/` of the repository <https://github.com/jpbald93/two-intersection-sets-pg3q-symmetries>, pinned at commit `6ee71c9` (Lean 4.33.1, Mathlib `0df444a360`). The file `TIV4/Basic.lean` contains 23 declarations and `TIV4/Axioms.lean` prints their axioms.
 
 For general odd square $q$ it checks: the closed forms of Lemma 9 ($K_\pm^2$ against Tallini Scafati's expression), the standard line equations after eliminating the number of $n$-lines, the factorisation that gives the two plane-section sizes, the residue $m\equiv n\equiv\frac12\pmod p$ used in Theorem A(1), the spread contradiction of Theorem A(2) for $r=2$ and for odd $r\mid q+1$, and the divisibility argument of Theorem A(3) for primes $r\mid q^2+1$ (including the cases $r\mid s\pm1$). For $q=9$ it checks the finite enumeration behind Proposition 3 (all $(m,n,k)$ with $0\le m<n\le10$, $1\le k\le819$, satisfying the standard equations and the integrality conditions), the size and planar quadratics, the numbers in Table 2 and the modular equality, the congruences of Lemma 22, the sizes in Lemmas 25 and 26, the Baer counting identity and its consequence, and the orbit--stabiliser arithmetic of Proposition 16 and Theorem C. It also records the parameters of Table 1 at $q=9,25,49$.
 
