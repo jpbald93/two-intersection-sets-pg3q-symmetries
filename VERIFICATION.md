@@ -180,3 +180,16 @@ classification (Penttila–Royle 1995, read second-hand through Marshall's `LITE
 priority sentence in §12 survives the audit; the gaps (Tallini originals not read, PR95 closed,
 nothing on collineation groups anywhere) are stated in the layer-15 file and were already stated
 in `SCOUT.md` §4 and in the paper.
+
+## 12. Erratum v1.0.2: order-13 open list (2026-12-27)
+
+A text-only correction to §6 and §13: §6 now lists the five order-13 subgroup classes of
+PΓL(4,25) (spread type, Q⊕1⊕1, Q1⊕Qb for b = 2, 3, 5) and marks the three Q1⊕Qb types open,
+and §13's parenthetical reads "(types Q⊕1⊕1 and Q1⊕Qb, b = 2, 3, 5)". No theorem, proof or
+computation changed; no Lean file changed and nothing was re-run. Rebuilt with xelatex twice:
+23 pages, no missing glyphs, PDF sha256
+`f5ddd02a8bb73770bc6c46bb47a7d2b1a50dea30c1be8e43b01f581a97540d66`; `PAPER.md` regenerated from
+`paper.tex`. `check_paper_format.py PAPER.md --final --pdf paper.pdf --lean-tree .` reports the
+same two accepted warnings and the same deliberate failures as §9 and nothing else. The deposit
+was rebuilt (294 hashed files) and `sha256sum -c SHA256SUMS` passes 294/294 from a fresh unpack;
+the Lean tree is untouched at the pin.

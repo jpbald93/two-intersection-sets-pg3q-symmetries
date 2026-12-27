@@ -150,3 +150,20 @@ twice: 23 pages, no missing glyphs, PDF sha256
 `b11619f9718a3ac25222cdd36d488b1ad01e25685a5028c0c96ed8353f74e61a`. The format checker reports the
 same three deliberate failures as in §10 and nothing else. The repository was advanced to v1.0.1 with
 this PDF and a rebuilt deposit; the Lean tree is untouched at the pin.
+
+## 12. Erratum: order-13 types in §6 and §13, 27 December 2026
+
+The q = 25 section (§6) and the limits section (§13) read as if Q⊕1⊕1 were the only open
+order-13 type. In PΓL(4,25) the subgroups of order 13 have five conjugacy classes: the spread
+type (already excluded by Theorem A(2)), Q⊕1⊕1, and Q1⊕Qb for b = 2, 3, 5 (fixed-point-free,
+not of spread type). Only the type Q⊕1⊕1 had been analysed, so the three types Q1⊕Qb were
+missing from the open list. §6 now carries one sentence listing the five types and stating that
+the Q1⊕Qb types (b = 2, 3, 5) are not excluded and remain open; the existing Q⊕1⊕1 paragraph is
+unchanged. §13's parenthetical "(type Q⊕1⊕1)" becomes "(types Q⊕1⊕1 and Q1⊕Qb, b = 2, 3, 5)".
+The introduction's pointer in §1.1 ("The elements of prime order of PΓL(4,25) that remain are
+listed in Section 6") and the sentence in §1.3 ("For q = 25 the orders 2, 3, 13 and 31 remain
+open") were checked and still read correctly. No theorem, proof, computation or Lean file
+changed, and nothing was re-run. Rebuilt with xelatex twice: 23 pages, no missing glyphs, PDF
+sha256 `f5ddd02a8bb73770bc6c46bb47a7d2b1a50dea30c1be8e43b01f581a97540d66`; `PAPER.md`
+regenerated from `paper.tex`. The repository was advanced to v1.0.2 with this PDF and a rebuilt
+deposit; the Lean tree is untouched at the pin.

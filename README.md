@@ -78,5 +78,6 @@ SHA256SUMS` verifies from its own unpack.
 
 ## Status
 
-Published at v1.0.0 on 2026-12-05. The paper is CC BY 4.0, the Lean code Apache 2.0. Zenodo/DOI is the
-author's separate step.
+Published at v1.0.2 on 2026-12-27; v1.0.2 is the text-only erratum that adds the missing order-13
+types to §6 and §13 (`CHANGE_LOG.md` §12). The paper is CC BY 4.0, the Lean code Apache 2.0.
+Zenodo/DOI is the author's separate step.
